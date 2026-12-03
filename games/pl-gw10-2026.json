@@ -4,23 +4,23 @@
  "competition": "Premier League",
  "status": "active",
  "started": "GW10, Fri 6 Nov 2026",
- "updated": "Tue 1 Dec 2026",
- "next_week": "Week 4 (GW13, midweek)",
- "deadline": "Picks in for Week 4",
- "headline": "Week 4 picks are in: 6 of the 8 on Liverpool v Sunderland (72%), including Joe S.; Charlie C. and Terri B. on Chelsea v Palace (60%). Both games Wed 2 Dec, 19:30.",
+ "updated": "Thu 3 Dec 2026",
+ "next_week": "Week 5 (GW14)",
+ "deadline": "Sat 5 Dec, 12:30 (Chelsea v Liverpool, first kick-off)",
+ "headline": "Week 4: all 8 through, both games won in injury time. Week 5 pick: Joe S. Bournemouth v Hull (68%). Jason F. and Jess D. can't follow him there.",
  "result": "",
  "summary": {
   "entries_remaining": 8,
-  "entries_remaining_note": "After Week 3 (11 down to 8)",
-  "knocked_out": 3,
-  "knocked_out_pct": "27%",
-  "knocked_out_note": "Week 3: Luke S., Ellie B., Kezia K.",
+  "entries_remaining_note": "After Week 4 (no one out)",
+  "knocked_out": 0,
+  "knocked_out_pct": "0%",
+  "knocked_out_note": "Week 4: Liverpool 6, Chelsea 2, all won",
   "my_alive": 1,
   "my_total": 3,
-  "my_alive_note": "Joe S. through Week 3 (Leeds 3-0). 1 of the 8 left",
-  "next_pick": "Liverpool",
-  "next_pick_pct": 72,
-  "next_pick_note": "Joe S. v Sunderland (H), Wed 2 Dec 19:30"
+  "my_alive_note": "Joe S. through Week 4 (Liverpool 2-1)",
+  "next_pick": "Bournemouth",
+  "next_pick_pct": 68,
+  "next_pick_note": "Joe S. v Hull (H), Sat 5 Dec 15:00"
  },
  "weeks": [
   "Week 1",
@@ -85,7 +85,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   }
@@ -143,19 +143,19 @@
    "fixture": "Liverpool v Sunderland (H)",
    "win_pct": 72,
    "source": "The Odds API (UK books), Tue 1 Dec",
-   "backup": "Picks are in",
-   "reason": "Submitted. Clear best price of the round. 5 of the other 7 are on Liverpool too; Charlie C. and Terri B. went Chelsea."
+   "backup": "Through",
+   "reason": "Liverpool won 2-1 with a 95th-minute winner. Through."
   },
   {
    "entry": "Joe S.",
    "lms_week": "Week 5 (GW14)",
-   "dates": "5-7 Dec",
+   "dates": "5-6 Dec",
    "pick": "Bournemouth",
    "fixture": "Bournemouth v Hull (H)",
-   "win_pct": 66,
-   "source": "The Odds API (UK books)",
-   "backup": "Man Utd v Coventry 64%",
-   "reason": "Bournemouth at home to Hull (66%), now on bookmaker prices. Man Utd v Coventry (64%) is the backup."
+   "win_pct": 68,
+   "source": "The Odds API (UK books), Thu 3 Dec",
+   "backup": "Man Utd v Coventry 63%",
+   "reason": "Best price of the week. Jason F. and Jess D. have used Bournemouth, so at most 5 of the other 7 can join him. Forecast: Man Utd 27% of the field, Bournemouth 24%."
   },
   {
    "entry": "Joe S.",
@@ -163,10 +163,10 @@
    "dates": "12-14 Dec",
    "pick": "Man City",
    "fixture": "Man City v Chelsea (H)",
-   "win_pct": 63,
-   "source": "Model",
-   "backup": "Coventry v Aston Villa 57%",
-   "reason": "Man City at home to Chelsea, the best model price of GW15. Joe S. has kept City. Model price until markets open."
+   "win_pct": 62,
+   "source": "The Odds API (UK books)",
+   "backup": "Brighton v Everton 56%",
+   "reason": "Best price of GW15 that Joe S. can use (Arsenal and Liverpool are used)."
   }
  ],
  "field": [
@@ -529,19 +529,19 @@
   }
  ],
  "flags": [
-  "Week 1: all three through. Week 2: Alfie S. out (City 1-1), Ray S. out (Brighton 0-2 at Hull), Joe S. through (Spurs 2-0). Week 3: Joe S. through (Leeds 3-0). Week 4: Joe S. on Liverpool.",
-  "Week 3: all 8 left picked Leeds and all went through. Luke S., Ellie B. and Kezia K. went out (picks not on the sheet).",
-  "Week 4: 6 on Liverpool (72%), 2 on Chelsea (60%). If Liverpool slip and Chelsea win, Charlie C. and Terri B. are the last two.",
-  "Chance everyone goes out on Wednesday: about 11%. Check the organiser's rule for that case (rollover or everyone back in).",
-  "Week 5 on bookmaker prices: Bournemouth v Hull 68%, Man Utd v Coventry 64%. Jason F. and Jess D. have used Bournemouth.",
-  "Week 6 (GW15, 12 Dec) is model prices until markets open."
+  "Week 1: all three through. Week 2: Alfie S. and Ray S. out, Joe S. through. Weeks 3 and 4: Joe S. through (Leeds 3-0, Liverpool 2-1).",
+  "Week 4: all 8 through. Liverpool and Chelsea both won in injury time.",
+  "Week 5: Bournemouth v Hull 68%, Leeds v Ipswich 65% (Joe S. used Leeds), Man Utd v Coventry 63%, Villa v Palace 57%. Jason F. and Jess D. can't use Bournemouth.",
+  "Joe S. paths compared against the simulated field: Bournemouth then Man City is alive after Week 6 42% of the time with about 15% of everyone standing; Man Utd then Man City 39% and 13%.",
+  "About a 25% chance all 7 others are out by the end of Week 6.",
+  "Re-check prices on Saturday morning."
  ],
  "pileons": [
   "Week 1 (actual): Arsenal 25 of 47, all through. Chelsea 7, all out.",
   "Week 2 (actual): Villa 11 and Man City 9 both drew, Brighton 3 and Chelsea 2 lost. Spurs 7, Bournemouth 3 and Coventry 1 through.",
   "Week 3 (actual): Leeds, all 8 survivors. Everyone through.",
-  "Week 4 (actual): Liverpool 6, Chelsea 2.",
-  "Week 5 forecast: Man Utd (29%), Bournemouth (22%), Villa (19%)."
+  "Week 4 (actual): Liverpool 6, Chelsea 2. All through.",
+  "Week 5 forecast: Man Utd (27%), Bournemouth (24%), Villa (18%), Newcastle (14%)."
  ],
  "history": [
   {
@@ -564,6 +564,13 @@
    "entries_start": 11,
    "knocked_out": 3,
    "note": "All 8 survivors picked Leeds (3-0 v Coventry). Luke S., Ellie B. and Kezia K. went out; their picks weren't on the sheet."
+  },
+  {
+   "week": "Week 4",
+   "gw": "GW13",
+   "entries_start": 8,
+   "knocked_out": 0,
+   "note": "Picks: Liverpool 6, Chelsea 2. Both won in injury time: Liverpool 2-1 Sunderland (Barcola, 95th minute), Chelsea 2-1 Palace (Colwill 94th, Estevao 96th). Everyone through."
   }
  ],
  "series": "Cricketers",
@@ -933,7 +940,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -959,7 +966,7 @@
     {
      "week": "Week 4",
      "team": "Chelsea",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -985,7 +992,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -1011,7 +1018,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -1037,7 +1044,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -1063,7 +1070,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -1089,7 +1096,7 @@
     {
      "week": "Week 4",
      "team": "Liverpool",
-     "result": ""
+     "result": "W"
     }
    ]
   },
@@ -1115,7 +1122,7 @@
     {
      "week": "Week 4",
      "team": "Chelsea",
-     "result": ""
+     "result": "W"
     }
    ]
   },

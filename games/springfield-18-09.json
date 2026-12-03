@@ -4,23 +4,23 @@
  "competition": "Premier League",
  "status": "active",
  "started": "18 Sep 2026 (TBC)",
- "updated": "Mon 30 Nov 2026",
- "next_week": "Week 8 (GW13, midweek)",
- "deadline": "Picks in for Week 8",
- "headline": "I'm out, still tracking the field. 10 left after Week 7, all through on Leeds. Week 8 is midweek: 4 on Liverpool v Sunderland, and 2 on Hull at home to Forest.",
+ "updated": "Thu 3 Dec 2026",
+ "next_week": "Week 9 (GW14)",
+ "deadline": "Picks in for Week 9",
+ "headline": "I'm out, still tracking the field. 7 left after Week 8. Week 9: 4 on Aston Villa v Palace, plus singles on Bournemouth, Man Utd and Everton.",
  "result": "",
  "summary": {
-  "entries_remaining": 10,
-  "entries_remaining_note": "After Week 7 (13 down to 10)",
+  "entries_remaining": 7,
+  "entries_remaining_note": "After Week 8 (10 down to 7)",
   "knocked_out": 3,
-  "knocked_out_pct": "23%",
-  "knocked_out_note": "Week 7: Brighton, Liverpool and Villa singles went out",
+  "knocked_out_pct": "30%",
+  "knocked_out_note": "Week 8: Hull 2, Bournemouth 1",
   "my_alive": 0,
   "my_total": 2,
   "my_alive_note": "Alfie S. 2 out in Week 6 (Villa). Alfie S. 1 out in Week 3",
-  "next_pick": "Liverpool",
-  "next_pick_pct": 72,
-  "next_pick_note": "The field's big pick: 4 of 10 on Liverpool v Sunderland, Wed 2 Dec, 19:30"
+  "next_pick": "Aston Villa",
+  "next_pick_pct": 58,
+  "next_pick_note": "The field's big pick: 4 of 7 on Villa v Crystal Palace, Sat 5 Dec, 15:00"
  },
  "weeks": [
   "Week 1",
@@ -31,7 +31,8 @@
   "Week 6",
   "Week 7",
   "Week 8",
-  "Week 9"
+  "Week 9",
+  "Week 10"
  ],
  "entries": [
   {
@@ -134,6 +135,13 @@
    "entries_start": 13,
    "knocked_out": 3,
    "note": "Leeds 10 all won (v Coventry). Out: Brighton 1 (v Newcastle), Liverpool 1 (at Everton), Aston Villa 1 (at Ipswich). The organiser's first email had Dan R. on Man Utd; the latest sheet shows Leeds."
+  },
+  {
+   "week": "Week 8",
+   "gw": "GW13",
+   "entries_start": 10,
+   "knocked_out": 3,
+   "note": "Liverpool 4 (v Sunderland), Coventry 1 (v Ipswich), Villa 1 (v Everton) and Newcastle 1 (v Man Utd) all won. Out: Hull 2 (v Forest), Bournemouth 1 (v Brighton)."
   }
  ],
  "plan": [],
@@ -141,72 +149,72 @@
   {
    "team": "Sunderland",
    "share": 1.0,
-   "count": 10
+   "count": 7
   },
   {
    "team": "Crystal Palace",
    "share": 1.0,
-   "count": 10
-  },
-  {
-   "team": "Man Utd",
-   "share": 1.0,
-   "count": 10
+   "count": 7
   },
   {
    "team": "Fulham",
    "share": 1.0,
-   "count": 10
-  },
-  {
-   "team": "Newcastle",
-   "share": 0.9,
-   "count": 9
-  },
-  {
-   "team": "Aston Villa",
-   "share": 0.9,
-   "count": 9
-  },
-  {
-   "team": "Coventry",
-   "share": 0.9,
-   "count": 9
-  },
-  {
-   "team": "Brentford",
-   "share": 0.8,
-   "count": 8
+   "count": 7
   },
   {
    "team": "Hull",
-   "share": 0.8,
-   "count": 8
+   "share": 1.0,
+   "count": 7
   },
   {
-   "team": "Everton",
-   "share": 0.6,
+   "team": "Man Utd",
+   "share": 0.857,
    "count": 6
   },
   {
+   "team": "Newcastle",
+   "share": 0.857,
+   "count": 6
+  },
+  {
+   "team": "Coventry",
+   "share": 0.857,
+   "count": 6
+  },
+  {
+   "team": "Brentford",
+   "share": 0.857,
+   "count": 6
+  },
+  {
+   "team": "Everton",
+   "share": 0.429,
+   "count": 3
+  },
+  {
    "team": "Brighton",
-   "share": 0.5,
-   "count": 5
+   "share": 0.429,
+   "count": 3
   },
   {
    "team": "Bournemouth",
-   "share": 0.4,
-   "count": 4
+   "share": 0.429,
+   "count": 3
+  },
+  {
+   "team": "Aston Villa",
+   "share": 0.286,
+   "count": 2
   },
   {
    "team": "Spurs",
-   "share": 0.1,
-   "count": 1
+   "share": 0.0,
+   "count": 0
   },
   {
    "team": "Man City",
-   "share": 0.1,
-   "count": 1
+   "share": 0.0,
+   "count": 0
   },
   {
    "team": "Liverpool",
@@ -231,112 +239,12 @@
  ],
  "fixtures": [
   {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Tue 1 Dec, 20:00",
-   "fixture": "Coventry v Ipswich",
-   "favourite": "Coventry",
-   "win_pct": 40,
-   "source": "The Odds API (UK books)",
-   "my_entries": "No clear favourite"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 19:30",
-   "fixture": "Chelsea v Crystal Palace",
-   "favourite": "Chelsea",
-   "win_pct": 60,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Used"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 19:30",
-   "fixture": "Hull v Forest",
-   "favourite": "Forest",
-   "win_pct": 49,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Yes (10 of 10 can use)"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 19:30",
-   "fixture": "Man City v Leeds",
-   "favourite": "Man City",
-   "win_pct": 57,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Yes (1 of 10 can use)"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 19:30",
-   "fixture": "Liverpool v Sunderland",
-   "favourite": "Liverpool",
-   "win_pct": 72,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Used"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 20:15",
-   "fixture": "Brentford v Arsenal",
-   "favourite": "Arsenal",
-   "win_pct": 49,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Used"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 20:15",
-   "fixture": "Aston Villa v Everton",
-   "favourite": "Aston Villa",
-   "win_pct": 48,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Yes (9 of 10 can use)"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 20:15",
-   "fixture": "Bournemouth v Brighton",
-   "favourite": "Bournemouth",
-   "win_pct": 44,
-   "source": "The Odds API (UK books)",
-   "my_entries": "No clear favourite"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Wed 2 Dec, 20:15",
-   "fixture": "Newcastle v Man Utd",
-   "favourite": "Newcastle",
-   "win_pct": 43,
-   "source": "The Odds API (UK books)",
-   "my_entries": "No clear favourite"
-  },
-  {
-   "week": "Week 8",
-   "gw": "GW13",
-   "date": "Thu 3 Dec, 20:00",
-   "fixture": "Spurs v Fulham",
-   "favourite": "Spurs",
-   "win_pct": 55,
-   "source": "The Odds API (UK books)",
-   "my_entries": "Yes (1 of 10 can use)"
-  },
-  {
    "week": "Week 9",
    "gw": "GW14",
    "date": "Sat 5 Dec, 12:30",
    "fixture": "Chelsea v Liverpool",
    "favourite": "Liverpool",
-   "win_pct": 45,
+   "win_pct": 44,
    "source": "The Odds API (UK books)",
    "my_entries": "No clear favourite"
   },
@@ -346,9 +254,9 @@
    "date": "Sat 5 Dec, 15:00",
    "fixture": "Aston Villa v Crystal Palace",
    "favourite": "Aston Villa",
-   "win_pct": 57,
+   "win_pct": 58,
    "source": "The Odds API (UK books)",
-   "my_entries": "Yes (9 of 10 can use)"
+   "my_entries": "Yes (2 of 7 can use)"
   },
   {
    "week": "Week 9",
@@ -356,9 +264,9 @@
    "date": "Sat 5 Dec, 15:00",
    "fixture": "Bournemouth v Hull",
    "favourite": "Bournemouth",
-   "win_pct": 66,
+   "win_pct": 68,
    "source": "The Odds API (UK books)",
-   "my_entries": "Yes (4 of 10 can use)"
+   "my_entries": "Yes (3 of 7 can use)"
   },
   {
    "week": "Week 9",
@@ -368,7 +276,7 @@
    "favourite": "Man Utd",
    "win_pct": 64,
    "source": "The Odds API (UK books)",
-   "my_entries": "Yes (10 of 10 can use)"
+   "my_entries": "Yes (6 of 7 can use)"
   },
   {
    "week": "Week 9",
@@ -376,7 +284,7 @@
    "date": "Sat 5 Dec, 15:00",
    "fixture": "Leeds v Ipswich",
    "favourite": "Leeds",
-   "win_pct": 61,
+   "win_pct": 63,
    "source": "The Odds API (UK books)",
    "my_entries": "Used"
   },
@@ -398,7 +306,7 @@
    "favourite": "Man City",
    "win_pct": 48,
    "source": "The Odds API (UK books)",
-   "my_entries": "Yes (1 of 10 can use)"
+   "my_entries": "Used"
   },
   {
    "week": "Week 9",
@@ -406,7 +314,7 @@
    "date": "Sun 6 Dec, 14:00",
    "fixture": "Everton v Fulham",
    "favourite": "Everton",
-   "win_pct": 41,
+   "win_pct": 40,
    "source": "The Odds API (UK books)",
    "my_entries": "No clear favourite"
   },
@@ -416,9 +324,9 @@
    "date": "Sun 6 Dec, 14:00",
    "fixture": "Newcastle v Sunderland",
    "favourite": "Newcastle",
-   "win_pct": 49,
+   "win_pct": 51,
    "source": "The Odds API (UK books)",
-   "my_entries": "Yes (9 of 10 can use)"
+   "my_entries": "Yes (6 of 7 can use)"
   },
   {
    "week": "Week 9",
@@ -433,63 +341,16 @@
  ],
  "flags": [
   "I'm out. Alfie S. 2 went out in Week 6 on Aston Villa; the page now just tracks the field.",
-  "Week 8 picks: Liverpool 4 (72% v Sunderland), Hull 2 (25% v Forest), and singles on Villa (48% v Everton), Bournemouth (44% v Brighton), Newcastle (43% v Man Utd) and Coventry (40% v Ipswich). On today's prices about 5 of 10 get through.",
-  "Coventry v Ipswich is on Tuesday night, a day before the rest, so Kevin F. finds out first.",
-  "Chance all 10 go out (a rollover) on these prices: about 2%. Liverpool are the only pick better than 50%.",
-  "Dan R.'s Week 7 pick shows as Leeds on the organiser's latest sheet (the earlier email had Man Utd), so he's counted as through."
+  "Week 9 picks: Aston Villa 4 (58% v Palace), Bournemouth 1 (68% v Hull), Man Utd 1 (64% v Coventry), Everton 1 (40% v Fulham). On today's prices about 4 of 7 get through.",
+  "Chance all 7 go out (a rollover) on these prices: about 3%.",
+  "Karen T. has gone off-piste on Everton, the only pick under 50%. Kevin F. (Bournemouth) and Scott L. (Man Utd) have the two best prices."
  ],
  "pileons": [
-  "Week 7: Leeds 10 of 13, all won. The three singles (Brighton, Liverpool, Villa) went out.",
-  "Week 8: Liverpool 4 of 10 is the only group. The other six are spread over five teams, including two on Hull at 25%.",
-  "Week 9 (GW14, 5 to 6 Dec, to be confirmed): Bournemouth v Hull, Man Utd v Coventry and Leeds v Ipswich are the shortest prices. Nobody left can use Leeds, and only 4 can use Bournemouth."
+  "Week 8: Liverpool 4 of 10, all won. The two on Hull and the one on Bournemouth went out.",
+  "Week 9: Villa 4 of 7 (Gill F., Joe M., Neil P., Stuart V.). If Villa slip, at most three can be left.",
+  "Nobody left can use Liverpool, Leeds, Chelsea or Arsenal."
  ],
  "players": [
-  {
-   "name": "Dan R.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Man City",
-     "result": "W"
-    },
-    {
-     "week": "Week 3",
-     "team": "Liverpool",
-     "result": "W"
-    },
-    {
-     "week": "Week 4",
-     "team": "Chelsea",
-     "result": "W"
-    },
-    {
-     "week": "Week 5",
-     "team": "Everton",
-     "result": "W"
-    },
-    {
-     "week": "Week 6",
-     "team": "Spurs",
-     "result": "W"
-    },
-    {
-     "week": "Week 7",
-     "team": "Leeds",
-     "result": "W"
-    },
-    {
-     "week": "Week 8",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
   {
    "name": "Joe M.",
    "status": "Alive",
@@ -532,6 +393,11 @@
     {
      "week": "Week 8",
      "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Aston Villa",
      "result": ""
     }
    ]
@@ -578,6 +444,11 @@
     {
      "week": "Week 8",
      "team": "Coventry",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Bournemouth",
      "result": ""
     }
    ]
@@ -624,6 +495,11 @@
     {
      "week": "Week 8",
      "team": "Newcastle",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Aston Villa",
      "result": ""
     }
    ]
@@ -670,6 +546,11 @@
     {
      "week": "Week 8",
      "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Aston Villa",
      "result": ""
     }
    ]
@@ -716,6 +597,11 @@
     {
      "week": "Week 8",
      "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Everton",
      "result": ""
     }
    ]
@@ -762,6 +648,11 @@
     {
      "week": "Week 8",
      "team": "Aston Villa",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Man Utd",
      "result": ""
     }
    ]
@@ -808,13 +699,64 @@
     {
      "week": "Week 8",
      "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 9",
+     "team": "Aston Villa",
+     "result": ""
+    }
+   ]
+  },
+  {
+   "name": "Dan R.",
+   "status": "Out Week 8",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Arsenal",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Man City",
+     "result": "W"
+    },
+    {
+     "week": "Week 3",
+     "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Chelsea",
+     "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Everton",
+     "result": "W"
+    },
+    {
+     "week": "Week 6",
+     "team": "Spurs",
+     "result": "W"
+    },
+    {
+     "week": "Week 7",
+     "team": "Leeds",
+     "result": "W"
+    },
+    {
+     "week": "Week 8",
+     "team": "Bournemouth",
      "result": ""
     }
    ]
   },
   {
    "name": "Tom O.",
-   "status": "Alive",
+   "status": "Out Week 8",
    "picks": [
     {
      "week": "Week 1",
@@ -860,7 +802,7 @@
   },
   {
    "name": "Steven S.",
-   "status": "Alive",
+   "status": "Out Week 8",
    "picks": [
     {
      "week": "Week 1",

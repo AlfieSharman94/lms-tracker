@@ -8,7 +8,7 @@
  "next_week": "",
  "deadline": "",
  "headline": "",
- "result": "Charlie C. won in Week 5 (GW14), the only pick on Man Utd. Bournemouth lost to Hull (4 out) and Villa failed to beat Palace (3 out, including Joe S.). Alfie S. and Ray S. went out in Week 2.",
+ "result": "Charlie C. won in Week 5 (GW14), the only pick on Man Utd. Bournemouth lost to Hull (4 out) and Villa drew with Palace (3 out, including Joe S.). Alfie S. and Ray S. went out in Week 2.",
  "summary": {
   "entries_remaining": 1,
   "entries_remaining_note": "Winner: Charlie C. (Man Utd)",
@@ -89,7 +89,7 @@
     {
      "week": "Week 5",
      "team": "Aston Villa",
-     "result": "L"
+     "result": "D"
     }
    ]
   }
@@ -100,7 +100,7 @@
  "flags": [
   "47 entries, five weeks. Week 2 took out 25 of 36: Villa (11) and Man City (9) both drew.",
   "Charlie C. won with Arsenal, Spurs, Leeds, Chelsea, Man Utd. Charlie C. and Terri B. were the only two off Liverpool in Week 4.",
-  "Joe S. lasted to the final week: Arsenal, Spurs, Leeds, Liverpool, then out on Villa against Palace.",
+  "Joe S. lasted to the final week: Arsenal, Spurs, Leeds, Liverpool, then out on Villa (draw with Palace).",
   "Alfie S. (Man City draw) and Ray S. (Brighton, two injury-time goals at Hull) both went out in Week 2.",
   "Week 5 forecast: Man Utd 27%, Bournemouth 24%, Villa 18% of the field. Actual: Bournemouth 50%, Villa 38%, Man Utd 13%. The least-picked of the three won.",
   "Matt W. and Chris S. picked the same team all five weeks again."
@@ -146,7 +146,7 @@
    "gw": "GW14",
    "entries_start": 8,
    "knocked_out": 7,
-   "note": "Picks: Bournemouth 4, Aston Villa 3, Man Utd 1. Hull beat Bournemouth (Craig N., Matt W., Chris S., Terri B. out). Villa failed to beat Palace (Jason F., Jess D., Joe S. out). Charlie C. on Man Utd v Coventry won the game."
+   "note": "Picks: Bournemouth 4, Aston Villa 3, Man Utd 1. Hull beat Bournemouth (Craig N., Matt W., Chris S., Terri B. out). Villa drew with Palace (Jason F., Jess D., Joe S. out). Charlie C. on Man Utd v Coventry won the game."
   }
  ],
  "series": "Cricketers",
@@ -303,7 +303,7 @@
     {
      "week": "Week 5",
      "team": "Aston Villa",
-     "result": "L"
+     "result": "D"
     }
    ]
   },
@@ -334,7 +334,7 @@
     {
      "week": "Week 5",
      "team": "Aston Villa",
-     "result": "L"
+     "result": "D"
     }
    ]
   },
@@ -365,7 +365,7 @@
     {
      "week": "Week 5",
      "team": "Aston Villa",
-     "result": "L"
+     "result": "D"
     }
    ]
   },

@@ -8,16 +8,16 @@
  "next_week": "",
  "deadline": "",
  "headline": "",
- "result": "Won in Week 5 (GW14) by the only entry on Man Utd. Hull beat Bournemouth, so Joe S. went out in the final week after four wins. Alfie S. and Ray S. went out in Week 2.",
+ "result": "Charlie C. won in Week 5 (GW14), the only pick on Man Utd. Bournemouth lost to Hull (4 out) and Villa failed to beat Palace (3 out, including Joe S.). Alfie S. and Ray S. went out in Week 2.",
  "summary": {
   "entries_remaining": 1,
-  "entries_remaining_note": "Winner: the Man Utd pick",
+  "entries_remaining_note": "Winner: Charlie C. (Man Utd)",
   "knocked_out": 7,
   "knocked_out_pct": "88%",
-  "knocked_out_note": "Week 5: Hull beat Bournemouth",
+  "knocked_out_note": "Week 5: Bournemouth 4, Villa 3",
   "my_alive": 0,
   "my_total": 3,
-  "my_alive_note": "Joe S. out in Week 5 on Bournemouth",
+  "my_alive_note": "Joe S. out in Week 5 on Villa",
   "next_pick": "",
   "next_pick_pct": null,
   "next_pick_note": "Game finished"
@@ -88,7 +88,7 @@
     },
     {
      "week": "Week 5",
-     "team": "Bournemouth",
+     "team": "Aston Villa",
      "result": "L"
     }
    ]
@@ -99,17 +99,18 @@
  "fixtures": [],
  "flags": [
   "47 entries, five weeks. Week 2 took out 25 of 36: Villa (11) and Man City (9) both drew.",
-  "Joe S. lasted to the final week: Arsenal, Spurs, Leeds, Liverpool, then out on Bournemouth (lost to Hull).",
+  "Charlie C. won with Arsenal, Spurs, Leeds, Chelsea, Man Utd. Charlie C. and Terri B. were the only two off Liverpool in Week 4.",
+  "Joe S. lasted to the final week: Arsenal, Spurs, Leeds, Liverpool, then out on Villa against Palace.",
   "Alfie S. (Man City draw) and Ray S. (Brighton, two injury-time goals at Hull) both went out in Week 2.",
-  "Weeks 3 and 4 knocked out no one who picked: all 8 on Leeds, then Liverpool and Chelsea both won in injury time.",
-  "Week 5 forecast had Man Utd (27%) just ahead of Bournemouth (24%). The lone Man Utd pick won it."
+  "Week 5 forecast: Man Utd 27%, Bournemouth 24%, Villa 18% of the field. Actual: Bournemouth 50%, Villa 38%, Man Utd 13%. The least-picked of the three won.",
+  "Matt W. and Chris S. picked the same team all five weeks again."
  ],
  "pileons": [
   "Week 1 (actual): Arsenal 25 of 47, all through. Chelsea 7, all out.",
   "Week 2 (actual): Villa 11 and Man City 9 both drew, Brighton 3 and Chelsea 2 lost. Spurs 7, Bournemouth 3 and Coventry 1 through.",
   "Week 3 (actual): Leeds, all 8 survivors. Everyone through.",
   "Week 4 (actual): Liverpool 6, Chelsea 2. All through.",
-  "Week 5 (actual): Bournemouth lost to Hull. Man Utd beat Coventry; one entry on them, the winner."
+  "Week 5 (actual): Bournemouth 4 of 8 and Villa 3, all out. Man Utd 1 (Charlie C.), the winner."
  ],
  "history": [
   {
@@ -145,41 +146,15 @@
    "gw": "GW14",
    "entries_start": 8,
    "knocked_out": 7,
-   "note": "Hull beat Bournemouth (Joe S. out). One entry picked Man Utd, who beat Coventry, and won the game. The other six went out."
+   "note": "Picks: Bournemouth 4, Aston Villa 3, Man Utd 1. Hull beat Bournemouth (Craig N., Matt W., Chris S., Terri B. out). Villa failed to beat Palace (Jason F., Jess D., Joe S. out). Charlie C. on Man Utd v Coventry won the game."
   }
  ],
  "series": "Cricketers",
  "forecast": null,
  "players": [
   {
-   "name": "Craig N.",
-   "status": "Week 5 TBC",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Spurs",
-     "result": "W"
-    },
-    {
-     "week": "Week 3",
-     "team": "Leeds",
-     "result": "W"
-    },
-    {
-     "week": "Week 4",
-     "team": "Liverpool",
-     "result": "W"
-    }
-   ]
-  },
-  {
    "name": "Charlie C.",
-   "status": "Week 5 TBC",
+   "status": "Won",
    "picks": [
     {
      "week": "Week 1",
@@ -200,63 +175,16 @@
      "week": "Week 4",
      "team": "Chelsea",
      "result": "W"
-    }
-   ]
-  },
-  {
-   "name": "Matt W.",
-   "status": "Week 5 TBC",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
     },
     {
-     "week": "Week 2",
-     "team": "Spurs",
-     "result": "W"
-    },
-    {
-     "week": "Week 3",
-     "team": "Leeds",
-     "result": "W"
-    },
-    {
-     "week": "Week 4",
-     "team": "Liverpool",
+     "week": "Week 5",
+     "team": "Man Utd",
      "result": "W"
     }
    ]
   },
   {
-   "name": "Chris S.",
-   "status": "Week 5 TBC",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Spurs",
-     "result": "W"
-    },
-    {
-     "week": "Week 3",
-     "team": "Leeds",
-     "result": "W"
-    },
-    {
-     "week": "Week 4",
-     "team": "Liverpool",
-     "result": "W"
-    }
-   ]
-  },
-  {
-   "name": "Joe S.",
+   "name": "Craig N.",
    "status": "Out Week 5",
    "picks": [
     {
@@ -287,8 +215,101 @@
    ]
   },
   {
+   "name": "Matt W.",
+   "status": "Out Week 5",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Arsenal",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Spurs",
+     "result": "W"
+    },
+    {
+     "week": "Week 3",
+     "team": "Leeds",
+     "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Bournemouth",
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "name": "Chris S.",
+   "status": "Out Week 5",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Arsenal",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Spurs",
+     "result": "W"
+    },
+    {
+     "week": "Week 3",
+     "team": "Leeds",
+     "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Bournemouth",
+     "result": "L"
+    }
+   ]
+  },
+  {
+   "name": "Joe S.",
+   "status": "Out Week 5",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Arsenal",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Spurs",
+     "result": "W"
+    },
+    {
+     "week": "Week 3",
+     "team": "Leeds",
+     "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Liverpool",
+     "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Aston Villa",
+     "result": "L"
+    }
+   ]
+  },
+  {
    "name": "Jason F.",
-   "status": "Week 5 TBC",
+   "status": "Out Week 5",
    "picks": [
     {
      "week": "Week 1",
@@ -309,12 +330,17 @@
      "week": "Week 4",
      "team": "Liverpool",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Aston Villa",
+     "result": "L"
     }
    ]
   },
   {
    "name": "Jess D.",
-   "status": "Week 5 TBC",
+   "status": "Out Week 5",
    "picks": [
     {
      "week": "Week 1",
@@ -335,12 +361,17 @@
      "week": "Week 4",
      "team": "Liverpool",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Aston Villa",
+     "result": "L"
     }
    ]
   },
   {
    "name": "Terri B.",
-   "status": "Week 5 TBC",
+   "status": "Out Week 5",
    "picks": [
     {
      "week": "Week 1",
@@ -361,6 +392,11 @@
      "week": "Week 4",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Bournemouth",
+     "result": "L"
     }
    ]
   },

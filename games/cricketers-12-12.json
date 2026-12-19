@@ -7,10 +7,10 @@
  "status": "active",
  "result": "",
  "started": "GW15, Sat 12 Dec 2026",
- "updated": "Mon 14 Dec 2026",
+ "updated": "Sat 19 Dec 2026",
  "next_week": "Week 2 (GW16)",
  "deadline": "Fri 18 Dec",
- "headline": "26 of 39 through Week 1. Alfie S. (Brighton) and Joe S. (Arsenal) are through; Ray S. went out on Man City's 3-3 draw with Chelsea. Week 2: Alfie on Man City v Hull, Joe on Brighton v Ipswich.",
+ "headline": "26 through Week 1. Week 2: 10 on Bournemouth (Alfie S. included) and 9 on Brighton (Joe S. included), 19 of 26 between them. Only 2 on Man City.",
  "summary": {
   "entries_remaining": 26,
   "entries_remaining_note": "Through Week 1",
@@ -20,9 +20,9 @@
   "my_alive": 2,
   "my_total": 3,
   "my_alive_note": "Ray S. out on Man City",
-  "next_pick": "Man City, Brighton",
-  "next_pick_pct": 94,
-  "next_pick_note": "Chance at least one through. Alfie S. Man City 78%, Joe S. Brighton 71%"
+  "next_pick": "Bournemouth, Brighton",
+  "next_pick_pct": 91,
+  "next_pick_note": "Chance at least one through. Alfie S. Bournemouth 69%, Joe S. Brighton 71%"
  },
  "weeks": [
   "Week 1",
@@ -42,7 +42,7 @@
     },
     {
      "week": "Week 2",
-     "team": "Man City",
+     "team": "Bournemouth",
      "result": ""
     }
    ]
@@ -80,12 +80,12 @@
    "entry": "Alfie S.",
    "lms_week": "Week 2",
    "dates": "Sat 19 to Mon 21 Dec",
-   "pick": "Man City",
-   "fixture": "Man City v Hull (Sat 19 Dec 15:00)",
-   "win_pct": 78,
+   "pick": "Bournemouth",
+   "fixture": "Bournemouth v Coventry (Sat 19 Dec 15:00)",
+   "win_pct": 69,
    "source": "Bookmakers",
-   "backup": "Bournemouth (69%)",
-   "reason": "Best price of the window. City drew 3-3 with Chelsea and Hull are in form, but 78% is still clear of everything else."
+   "backup": "Man City (78%)",
+   "reason": "Picked instead of Man City. Coventry lost 6-0 at home to Villa last week and have lost three of their last four. Leaves City unused for Alfie."
   },
   {
    "entry": "Joe S.",
@@ -508,9 +508,10 @@
   }
  ],
  "flags": [
-  "Week 2: 94% chance at least one of us gets through. Both are home games.",
-  "Doubling check: Man City 78% against Brighton 71% (Joe's best) is a 7-point gap, well short of the 15-point rule. Keep them apart.",
-  "Hull are the in-form side: three wins in four before this weekend, and Spurs didn't win there on Monday. City are still 78%, but that's the reason it isn't higher.",
+  "Week 2: Alfie S. went Bournemouth v Coventry (69%) rather than Man City; Joe S. on Brighton v Ipswich (71%). 91% chance at least one of us gets through.",
+  "Our two are on the two biggest Week 2 blocks: Bournemouth 10 of 26, Brighton 9. No edge on the field this week, but the entries are kept apart.",
+  "Man City are still unused by Alfie S. (Week 5 v Spurs is an option) and by 22 of the other 24.",
+  "Forecast check: the field avoided Man City for the second week running (5 picks over two weeks against about 14 expected) and went heavy on Brighton (20 against about 9). The model had the size of the pile-ons right but the wrong team both weeks.",
   "Week 3 trade-off. The plan puts Alfie on Arsenal at Palace (63%) and Joe on Liverpool at Hull (62%): 72% at least one of us through Week 3. The model's alternative keeps Arsenal for Alfie in Week 5 (v Ipswich, 84%) and puts Joe on Man City at Newcastle (51%): only 67% through Week 3, but 38% through Week 5 v 36%. Going with the stronger Week 3.",
   "Joe on Liverpool at Hull goes against the in-form side. The only other Week 3 options for him are Chelsea at Coventry (52%) and Man City at Newcastle (51%).",
   "Week 3 is now priced by the bookmakers. Weeks 4 and 5 are still model prices.",
@@ -518,8 +519,9 @@
   "Re-check odds before Friday's deadline."
  ],
  "pileons": [
-  "Week 1 (actual): Brighton 11 of 39 (28%) and Arsenal 7 all went through. The 13 out were spread across City, Man Utd, Forest, Liverpool, Spurs and Sunderland.",
-  "Week 2 forecast: Man City v Hull draws 33% of the 24 others, Bournemouth 19%, Arsenal 15%, Brighton 12%. If City slip, about a third of the field goes with Alfie.",
+  "Week 1 (actual): Brighton 11 of 39 and Arsenal 7 all went through. The 13 out were spread across City, Man Utd, Forest, Liverpool, Spurs and Sunderland.",
+  "Week 2 (actual): Bournemouth 10, Brighton 9, Leeds 3, Arsenal 2, Man City 2. Forecast was Man City 33% of the other 24, Bournemouth 19%, Arsenal 15%, Brighton 12%. Actual: Bournemouth 38%, Brighton 33%, Leeds 12%, Man City 8%, Arsenal 8%.",
+  "Most of last week's Brighton pickers moved to Bournemouth (7 of 10); most of the Arsenal and Newcastle pickers moved to Brighton (7 of 10).",
   "Week 3 forecast: Liverpool at Hull 23%, Arsenal at Palace 14%. Only 7 of the other 24 have used Arsenal, so Arsenal could draw more than the model expects."
  ],
  "history": [
@@ -985,6 +987,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -996,6 +1003,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1007,6 +1019,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1018,6 +1035,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Leeds",
+     "result": ""
     }
    ]
   },
@@ -1029,6 +1051,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Leeds",
+     "result": ""
     }
    ]
   },
@@ -1040,6 +1067,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1051,6 +1083,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1062,6 +1099,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Arsenal",
+     "result": ""
     }
    ]
   },
@@ -1073,6 +1115,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1084,6 +1131,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1095,6 +1147,11 @@
      "week": "Week 1",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1106,6 +1163,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1117,6 +1179,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Man City",
+     "result": ""
     }
    ]
   },
@@ -1128,6 +1195,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1139,6 +1211,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Leeds",
+     "result": ""
     }
    ]
   },
@@ -1150,6 +1227,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1161,6 +1243,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1172,6 +1259,11 @@
      "week": "Week 1",
      "team": "Arsenal",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1183,6 +1275,11 @@
      "week": "Week 1",
      "team": "Newcastle",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1194,6 +1291,11 @@
      "week": "Week 1",
      "team": "Newcastle",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1205,6 +1307,11 @@
      "week": "Week 1",
      "team": "Newcastle",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1216,6 +1323,11 @@
      "week": "Week 1",
      "team": "Newcastle",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1227,6 +1339,11 @@
      "week": "Week 1",
      "team": "Aston Villa",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": ""
     }
    ]
   },
@@ -1238,6 +1355,11 @@
      "week": "Week 1",
      "team": "Aston Villa",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": ""
     }
    ]
   },
@@ -1249,6 +1371,11 @@
      "week": "Week 1",
      "team": "Brentford",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Man City",
+     "result": ""
     }
    ]
   },
@@ -1260,6 +1387,11 @@
      "week": "Week 1",
      "team": "Brentford",
      "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Arsenal",
+     "result": ""
     }
    ]
   },

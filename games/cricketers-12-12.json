@@ -7,33 +7,32 @@
  "status": "active",
  "result": "",
  "started": "GW15, Sat 12 Dec 2026",
- "updated": "Sat 19 Dec 2026",
- "next_week": "Week 2 (GW16)",
- "deadline": "Fri 18 Dec",
- "headline": "26 through Week 1. Week 2: 10 on Bournemouth (Alfie S. included) and 9 on Brighton (Joe S. included), 19 of 26 between them. Only 2 on Man City.",
+ "updated": "Sun 20 Dec 2026",
+ "next_week": "Week 3 (GW17)",
+ "deadline": "TBC (first kick-off Sat 26 Dec, 12:30)",
+ "headline": "Alfie S. went out with the 10 on Bournemouth (1-1 v Coventry). Joe S. is through on Brighton, one of 14 confirmed through plus 2 on Arsenal v Man Utd tonight. Week 3: Joe on Liverpool at Hull.",
  "summary": {
-  "entries_remaining": 26,
-  "entries_remaining_note": "Through Week 1",
-  "knocked_out": 13,
-  "knocked_out_pct": "33%",
-  "knocked_out_note": "Man City 3, Man Utd 3, Forest 2, Liverpool 2, Spurs 2, Sunderland 1",
-  "my_alive": 2,
+  "entries_remaining": 16,
+  "entries_remaining_note": "14 through, 2 on Arsenal v Man Utd tonight",
+  "knocked_out": 10,
+  "knocked_out_pct": "38%",
+  "knocked_out_note": "All 10 on Bournemouth (1-1 v Coventry)",
+  "my_alive": 1,
   "my_total": 3,
-  "my_alive_note": "Ray S. out on Man City",
-  "next_pick": "Bournemouth, Brighton",
-  "next_pick_pct": 91,
-  "next_pick_note": "Chance at least one through. Alfie S. Bournemouth 69%, Joe S. Brighton 71%"
+  "my_alive_note": "Joe S.; Alfie S. out on Bournemouth",
+  "next_pick": "Liverpool",
+  "next_pick_pct": 60,
+  "next_pick_note": "Joe S., Hull v Liverpool, Sat 26 Dec 17:30"
  },
  "weeks": [
   "Week 1",
   "Week 2",
-  "Week 3",
-  "Week 4"
+  "Week 3"
  ],
  "entries": [
   {
    "entry": "Alfie S.",
-   "status": "Alive",
+   "status": "Out",
    "picks": [
     {
      "week": "Week 1",
@@ -43,7 +42,7 @@
     {
      "week": "Week 2",
      "team": "Bournemouth",
-     "result": ""
+     "result": "D"
     }
    ]
   },
@@ -70,6 +69,11 @@
     {
      "week": "Week 2",
      "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 3",
+     "team": "Liverpool",
      "result": ""
     }
    ]
@@ -77,59 +81,15 @@
  ],
  "plan": [
   {
-   "entry": "Alfie S.",
-   "lms_week": "Week 2",
-   "dates": "Sat 19 to Mon 21 Dec",
-   "pick": "Bournemouth",
-   "fixture": "Bournemouth v Coventry (Sat 19 Dec 15:00)",
-   "win_pct": 69,
-   "source": "Bookmakers",
-   "backup": "Man City (78%)",
-   "reason": "Picked instead of Man City. Coventry lost 6-0 at home to Villa last week and have lost three of their last four. Leaves City unused for Alfie."
-  },
-  {
-   "entry": "Joe S.",
-   "lms_week": "Week 2",
-   "dates": "Sat 19 to Mon 21 Dec",
-   "pick": "Brighton",
-   "fixture": "Brighton v Ipswich (Sun 20 Dec 14:00)",
-   "win_pct": 71,
-   "source": "Bookmakers",
-   "backup": "Bournemouth (69%)",
-   "reason": "Ipswich are winless in seven (five defeats), the latest 3-0 at home to Newcastle. Keeps Joe off City, so the two entries don't go out together."
-  },
-  {
-   "entry": "Alfie S.",
-   "lms_week": "Week 3",
-   "dates": "Sat 26 to Sun 27 Dec",
-   "pick": "Arsenal",
-   "fixture": "Crystal Palace v Arsenal (Sun 27 Dec 19:00)",
-   "win_pct": 63,
-   "source": "Bookmakers",
-   "backup": "Chelsea (52%)",
-   "reason": "Palace beat Man Utd but have lost four of their last six. Arsenal won 4-1 last time out."
-  },
-  {
    "entry": "Joe S.",
    "lms_week": "Week 3",
    "dates": "Sat 26 to Sun 27 Dec",
    "pick": "Liverpool",
    "fixture": "Hull v Liverpool (Sat 26 Dec 17:30)",
-   "win_pct": 62,
+   "win_pct": 60,
    "source": "Bookmakers",
-   "backup": "Chelsea (52%)",
-   "reason": "Near-equal price to Arsenal. The risk is Hull, who are strong at home. Liverpool are without a win in two (lost 3-0 at Chelsea, 0-0 v Leeds)."
-  },
-  {
-   "entry": "Alfie S.",
-   "lms_week": "Week 4",
-   "dates": "Tue 29 to Wed 30 Dec",
-   "pick": "Brentford",
-   "fixture": "Coventry v Brentford (Wed 30 Dec 19:30)",
-   "win_pct": 64,
-   "source": "Model",
-   "backup": "Chelsea (57%)",
-   "reason": "Coventry lost 6-0 at home to Villa and have lost three of their last four. Midweek, two days after Boxing Day. Model price."
+   "backup": "Chelsea (55%)",
+   "reason": "Best option Joe has left this week (Arsenal and Brighton used). Liverpool beat Spurs 2-1; Hull lost at City. The risk is Hull at home."
   },
   {
    "entry": "Joe S.",
@@ -137,175 +97,86 @@
    "dates": "Tue 29 to Wed 30 Dec",
    "pick": "Chelsea",
    "fixture": "Ipswich v Chelsea (Wed 30 Dec 20:15)",
-   "win_pct": 57,
+   "win_pct": 58,
    "source": "Model",
-   "backup": "Man City (52%)",
-   "reason": "Ipswich are winless in seven. Model price."
+   "backup": "Brentford (59%)",
+   "reason": "Ipswich have lost their last four, the latest 4-0 at Brighton. Model price."
+  },
+  {
+   "entry": "Joe S.",
+   "lms_week": "Week 5",
+   "dates": "Fri 1 to Sun 3 Jan",
+   "pick": "Brentford",
+   "fixture": "Brentford v Crystal Palace (Sat 2 Jan 15:00)",
+   "win_pct": 65,
+   "source": "Model",
+   "backup": "Man City (63%)",
+   "reason": "Palace have won once in seven. Model price. Man City v Spurs is the backup."
   }
  ],
  "field": [
   {
-   "team": "Man City",
-   "share": 1.0,
-   "count": 26
-  },
-  {
    "team": "Liverpool",
    "share": 1.0,
-   "count": 26
+   "count": 16
   },
   {
    "team": "Chelsea",
    "share": 1.0,
-   "count": 26
+   "count": 16
   },
   {
    "team": "Bournemouth",
    "share": 1.0,
-   "count": 26
+   "count": 16
   },
   {
    "team": "Spurs",
    "share": 1.0,
-   "count": 26
+   "count": 16
   },
   {
    "team": "Man Utd",
    "share": 1.0,
-   "count": 26
-  },
-  {
-   "team": "Leeds",
-   "share": 1.0,
-   "count": 26
-  },
-  {
-   "team": "Brentford",
-   "share": 0.923,
-   "count": 24
+   "count": 16
   },
   {
    "team": "Aston Villa",
-   "share": 0.923,
-   "count": 24
+   "share": 0.938,
+   "count": 15
+  },
+  {
+   "team": "Man City",
+   "share": 0.875,
+   "count": 14
+  },
+  {
+   "team": "Brentford",
+   "share": 0.875,
+   "count": 14
   },
   {
    "team": "Newcastle",
-   "share": 0.846,
-   "count": 22
+   "share": 0.812,
+   "count": 13
+  },
+  {
+   "team": "Leeds",
+   "share": 0.812,
+   "count": 13
   },
   {
    "team": "Arsenal",
-   "share": 0.731,
-   "count": 19
+   "share": 0.438,
+   "count": 7
   },
   {
    "team": "Brighton",
-   "share": 0.577,
-   "count": 15
+   "share": 0.25,
+   "count": 4
   }
  ],
  "fixtures": [
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sat 19 Dec 12:30",
-   "fixture": "Brentford v Newcastle",
-   "favourite": "Brentford",
-   "win_pct": 49,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (2 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sat 19 Dec 15:00",
-   "fixture": "Bournemouth v Coventry",
-   "favourite": "Bournemouth",
-   "win_pct": 69,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (2 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sat 19 Dec 15:00",
-   "fixture": "Leeds v Fulham",
-   "favourite": "Leeds",
-   "win_pct": 53,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (2 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sat 19 Dec 15:00",
-   "fixture": "Man City v Hull",
-   "favourite": "Man City",
-   "win_pct": 78,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (2 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sat 19 Dec 17:30",
-   "fixture": "Liverpool v Spurs",
-   "favourite": "Liverpool",
-   "win_pct": 49,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (2 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sun 20 Dec 14:00",
-   "fixture": "Brighton v Ipswich",
-   "favourite": "Brighton",
-   "win_pct": 71,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (1 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sun 20 Dec 14:00",
-   "fixture": "Forest v Everton",
-   "favourite": "Forest",
-   "win_pct": 45,
-   "source": "Bookmakers (21)",
-   "my_entries": "Yes (2 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sun 20 Dec 14:00",
-   "fixture": "Sunderland v Crystal Palace",
-   "favourite": "Sunderland",
-   "win_pct": 41,
-   "source": "Bookmakers (21)",
-   "my_entries": "No clear favourite"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Sun 20 Dec 16:30",
-   "fixture": "Arsenal v Man Utd",
-   "favourite": "Arsenal",
-   "win_pct": 70,
-   "source": "Bookmakers (20)",
-   "my_entries": "Yes (1 of 2)"
-  },
-  {
-   "week": "Week 2",
-   "gw": "GW16",
-   "date": "Mon 21 Dec 20:00",
-   "fixture": "Chelsea v Aston Villa",
-   "favourite": "Chelsea",
-   "win_pct": 48,
-   "source": "Bookmakers (19)",
-   "my_entries": "Yes (2 of 2)"
-  },
   {
    "week": "Week 3",
    "gw": "GW17",
@@ -313,7 +184,7 @@
    "fixture": "Aston Villa v Leeds",
    "favourite": "Aston Villa",
    "win_pct": 41,
-   "source": "Bookmakers (16)",
+   "source": "Bookmakers (21)",
    "my_entries": "No clear favourite"
   },
   {
@@ -322,9 +193,9 @@
    "date": "Sat 26 Dec 15:00",
    "fixture": "Everton v Sunderland",
    "favourite": "Everton",
-   "win_pct": 47,
-   "source": "Bookmakers (16)",
-   "my_entries": "Yes (2 of 2)"
+   "win_pct": 51,
+   "source": "Bookmakers (21)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -333,7 +204,7 @@
    "fixture": "Fulham v Brighton",
    "favourite": "Brighton",
    "win_pct": 47,
-   "source": "Bookmakers (16)",
+   "source": "Bookmakers (20)",
    "my_entries": "Used"
   },
   {
@@ -342,9 +213,9 @@
    "date": "Sat 26 Dec 15:00",
    "fixture": "Ipswich v Brentford",
    "favourite": "Brentford",
-   "win_pct": 51,
-   "source": "Bookmakers (16)",
-   "my_entries": "Yes (2 of 2)"
+   "win_pct": 52,
+   "source": "Bookmakers (20)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -352,9 +223,9 @@
    "date": "Sat 26 Dec 15:00",
    "fixture": "Spurs v Bournemouth",
    "favourite": "Spurs",
-   "win_pct": 44,
-   "source": "Bookmakers (16)",
-   "my_entries": "No clear favourite"
+   "win_pct": 45,
+   "source": "Bookmakers (20)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -362,9 +233,9 @@
    "date": "Sat 26 Dec 17:30",
    "fixture": "Hull v Liverpool",
    "favourite": "Liverpool",
-   "win_pct": 62,
-   "source": "Bookmakers (16)",
-   "my_entries": "Yes (2 of 2)"
+   "win_pct": 60,
+   "source": "Bookmakers (20)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -372,9 +243,9 @@
    "date": "Sat 26 Dec 20:00",
    "fixture": "Newcastle v Man City",
    "favourite": "Man City",
-   "win_pct": 51,
-   "source": "Bookmakers (16)",
-   "my_entries": "Yes (1 of 2)"
+   "win_pct": 52,
+   "source": "Bookmakers (20)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -382,9 +253,9 @@
    "date": "Sun 27 Dec 14:00",
    "fixture": "Coventry v Chelsea",
    "favourite": "Chelsea",
-   "win_pct": 52,
-   "source": "Bookmakers (16)",
-   "my_entries": "Yes (2 of 2)"
+   "win_pct": 55,
+   "source": "Bookmakers (19)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -392,9 +263,9 @@
    "date": "Sun 27 Dec 16:30",
    "fixture": "Man Utd v Forest",
    "favourite": "Man Utd",
-   "win_pct": 46,
-   "source": "Bookmakers (16)",
-   "my_entries": "Yes (2 of 2)"
+   "win_pct": 45,
+   "source": "Bookmakers (19)",
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 3",
@@ -402,9 +273,9 @@
    "date": "Sun 27 Dec 19:00",
    "fixture": "Crystal Palace v Arsenal",
    "favourite": "Arsenal",
-   "win_pct": 63,
-   "source": "Bookmakers (15)",
-   "my_entries": "Yes (1 of 2)"
+   "win_pct": 65,
+   "source": "Bookmakers (19)",
+   "my_entries": "Used"
   },
   {
    "week": "Week 4",
@@ -412,9 +283,9 @@
    "date": "Tue 29 Dec 19:30",
    "fixture": "Hull v Leeds",
    "favourite": "Leeds",
-   "win_pct": 44,
+   "win_pct": 46,
    "source": "Model",
-   "my_entries": "No clear favourite"
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 4",
@@ -422,7 +293,7 @@
    "date": "Tue 29 Dec 19:30",
    "fixture": "Spurs v Brighton",
    "favourite": "Brighton",
-   "win_pct": 42,
+   "win_pct": 44,
    "source": "Model",
    "my_entries": "No clear favourite"
   },
@@ -432,9 +303,9 @@
    "date": "Tue 29 Dec 20:15",
    "fixture": "Everton v Man City",
    "favourite": "Man City",
-   "win_pct": 52,
+   "win_pct": 55,
    "source": "Model",
-   "my_entries": "Yes (1 of 2)"
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 4",
@@ -442,9 +313,9 @@
    "date": "Wed 30 Dec 19:30",
    "fixture": "Coventry v Brentford",
    "favourite": "Brentford",
-   "win_pct": 64,
+   "win_pct": 59,
    "source": "Model",
-   "my_entries": "Yes (2 of 2)"
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 4",
@@ -452,9 +323,9 @@
    "date": "Wed 30 Dec 19:30",
    "fixture": "Crystal Palace v Bournemouth",
    "favourite": "Bournemouth",
-   "win_pct": 53,
+   "win_pct": 52,
    "source": "Model",
-   "my_entries": "Yes (2 of 2)"
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 4",
@@ -462,7 +333,7 @@
    "date": "Wed 30 Dec 19:30",
    "fixture": "Fulham v Arsenal",
    "favourite": "Arsenal",
-   "win_pct": 62,
+   "win_pct": 64,
    "source": "Model",
    "my_entries": "Used"
   },
@@ -472,9 +343,9 @@
    "date": "Wed 30 Dec 19:30",
    "fixture": "Man Utd v Sunderland",
    "favourite": "Man Utd",
-   "win_pct": 46,
+   "win_pct": 47,
    "source": "Model",
-   "my_entries": "Yes (2 of 2)"
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 4",
@@ -482,9 +353,9 @@
    "date": "Wed 30 Dec 19:30",
    "fixture": "Newcastle v Forest",
    "favourite": "Newcastle",
-   "win_pct": 45,
+   "win_pct": 48,
    "source": "Model",
-   "my_entries": "Yes (2 of 2)"
+   "my_entries": "Yes (1 of 1)"
   },
   {
    "week": "Week 4",
@@ -492,7 +363,7 @@
    "date": "Wed 30 Dec 20:15",
    "fixture": "Aston Villa v Liverpool",
    "favourite": "Aston Villa",
-   "win_pct": 41,
+   "win_pct": 40,
    "source": "Model",
    "my_entries": "No clear favourite"
   },
@@ -502,27 +373,124 @@
    "date": "Wed 30 Dec 20:15",
    "fixture": "Ipswich v Chelsea",
    "favourite": "Chelsea",
-   "win_pct": 57,
+   "win_pct": 58,
    "source": "Model",
-   "my_entries": "Yes (2 of 2)"
+   "my_entries": "Yes (1 of 1)"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Fri 1 Jan 20:00",
+   "fixture": "Leeds v Everton",
+   "favourite": "Leeds",
+   "win_pct": 55,
+   "source": "Model",
+   "my_entries": "Yes (1 of 1)"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 12:30",
+   "fixture": "Brighton v Man Utd",
+   "favourite": "Brighton",
+   "win_pct": 58,
+   "source": "Model",
+   "my_entries": "Used"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 15:00",
+   "fixture": "Arsenal v Ipswich",
+   "favourite": "Arsenal",
+   "win_pct": 85,
+   "source": "Model",
+   "my_entries": "Used"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 15:00",
+   "fixture": "Brentford v Crystal Palace",
+   "favourite": "Brentford",
+   "win_pct": 65,
+   "source": "Model",
+   "my_entries": "Yes (1 of 1)"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 15:00",
+   "fixture": "Forest v Fulham",
+   "favourite": "Forest",
+   "win_pct": 51,
+   "source": "Model",
+   "my_entries": "Yes (1 of 1)"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 15:00",
+   "fixture": "Liverpool v Coventry",
+   "favourite": "Liverpool",
+   "win_pct": 73,
+   "source": "Model",
+   "my_entries": "Used"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 15:00",
+   "fixture": "Sunderland v Hull",
+   "favourite": "Sunderland",
+   "win_pct": 46,
+   "source": "Bookmakers (12)",
+   "my_entries": "Yes (1 of 1)"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sat 2 Jan 17:30",
+   "fixture": "Bournemouth v Aston Villa",
+   "favourite": "Bournemouth",
+   "win_pct": 43,
+   "source": "Model",
+   "my_entries": "No clear favourite"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sun 3 Jan 14:00",
+   "fixture": "Chelsea v Newcastle",
+   "favourite": "Chelsea",
+   "win_pct": 42,
+   "source": "Model",
+   "my_entries": "No clear favourite"
+  },
+  {
+   "week": "Week 5",
+   "gw": "GW19",
+   "date": "Sun 3 Jan 16:30",
+   "fixture": "Man City v Spurs",
+   "favourite": "Man City",
+   "win_pct": 63,
+   "source": "Model",
+   "my_entries": "Yes (1 of 1)"
   }
  ],
  "flags": [
-  "Week 2: Alfie S. went Bournemouth v Coventry (69%) rather than Man City; Joe S. on Brighton v Ipswich (71%). 91% chance at least one of us gets through.",
-  "Our two are on the two biggest Week 2 blocks: Bournemouth 10 of 26, Brighton 9. No edge on the field this week, but the entries are kept apart.",
-  "Man City are still unused by Alfie S. (Week 5 v Spurs is an option) and by 22 of the other 24.",
-  "Forecast check: the field avoided Man City for the second week running (5 picks over two weeks against about 14 expected) and went heavy on Brighton (20 against about 9). The model had the size of the pile-ons right but the wrong team both weeks.",
-  "Week 3 trade-off. The plan puts Alfie on Arsenal at Palace (63%) and Joe on Liverpool at Hull (62%): 72% at least one of us through Week 3. The model's alternative keeps Arsenal for Alfie in Week 5 (v Ipswich, 84%) and puts Joe on Man City at Newcastle (51%): only 67% through Week 3, but 38% through Week 5 v 36%. Going with the stronger Week 3.",
-  "Joe on Liverpool at Hull goes against the in-form side. The only other Week 3 options for him are Chelsea at Coventry (52%) and Man City at Newcastle (51%).",
-  "Week 3 is now priced by the bookmakers. Weeks 4 and 5 are still model prices.",
-  "Week 4 (GW18) is midweek, two days after Boxing Day weekend. Provisional: Alfie S. Brentford at Coventry (64%), Joe S. Chelsea at Ipswich (57%). Week 5 (GW19): Alfie S. Liverpool v Coventry (72%), Joe S. Brentford v Palace (68%).",
-  "Re-check odds before Friday's deadline."
+  "Joe S. is our last entry. Week 3 options: Liverpool at Hull 60%, Chelsea at Coventry 55%, Man City at Newcastle 52%, Brentford at Ipswich 52%. Arsenal (65%) is used.",
+  "Trade-off: Liverpool now (60%), then Chelsea at Ipswich and Brentford v Palace, gives 60% through Week 3 and 22% through Week 5. Saving Liverpool for Coventry at home in Week 5 (73%) means Chelsea now (55%), then Brentford: 56% through Week 3, 24% through Week 5. Going with Liverpool: the Week 3 gap is real prices, Weeks 4 and 5 are model.",
+  "Newcastle won 4-1 at Brentford, so Man City at Newcastle is a no.",
+  "Arsenal v Man Utd tonight decides 2 more (Paul P., Mark C.). Field after Week 2 is 13 others plus those 2.",
+  "Of the 16 still in or pending, 16 can use Liverpool, 7 Arsenal, 16 Chelsea.",
+  "Week 4 (GW18) is midweek, two days after Boxing Day weekend. Week 4 and 5 prices are model only.",
+  "Re-check odds before the Week 3 deadline."
  ],
  "pileons": [
   "Week 1 (actual): Brighton 11 of 39 and Arsenal 7 all went through. The 13 out were spread across City, Man Utd, Forest, Liverpool, Spurs and Sunderland.",
-  "Week 2 (actual): Bournemouth 10, Brighton 9, Leeds 3, Arsenal 2, Man City 2. Forecast was Man City 33% of the other 24, Bournemouth 19%, Arsenal 15%, Brighton 12%. Actual: Bournemouth 38%, Brighton 33%, Leeds 12%, Man City 8%, Arsenal 8%.",
-  "Most of last week's Brighton pickers moved to Bournemouth (7 of 10); most of the Arsenal and Newcastle pickers moved to Brighton (7 of 10).",
-  "Week 3 forecast: Liverpool at Hull 23%, Arsenal at Palace 14%. Across all past Cricketers games the field has picked Arsenal less than the model expects (113 against 162), so 14% may be on the high side."
+  "Week 2 (actual): Bournemouth 10, Brighton 9, Leeds 3, Arsenal 2, Man City 2. Bournemouth's draw took out 10 of 26. Forecast had City as the pile-on (33%); the field went Bournemouth (38%) and Brighton (33%).",
+  "Week 3 forecast: Liverpool 19% of the others, Chelsea 14%, Everton 13%, Arsenal 12%. Joe is likely to share Liverpool with a few others."
  ],
  "history": [
   {
@@ -531,205 +499,104 @@
    "entries_start": 39,
    "knocked_out": 13,
    "note": "Picks: Brighton 11, Arsenal 7, Newcastle 4, Man City 3, Man Utd 3, Brentford 2, Forest 2, Aston Villa 2, Spurs 2, Liverpool 2, Sunderland 1. Man City 3-3 Chelsea (3 out, including Ray S.), Palace 2-1 Man Utd (3), Liverpool 0-0 Leeds (2), Sunderland 2-2 Forest (3), Spurs didn't win at Hull on Monday (2). Brighton 2-1 Everton (Alfie S.), Arsenal 4-1 Bournemouth (Joe S.), Ipswich 0-3 Newcastle, Fulham 0-2 Brentford and Coventry 0-6 Villa all won."
+  },
+  {
+   "week": "Week 2",
+   "gw": "GW16",
+   "entries_start": 26,
+   "knocked_out": 10,
+   "note": "Picks: Bournemouth 10, Brighton 9, Leeds 3, Arsenal 2, Man City 2. Bournemouth 1-1 Coventry took out all 10, including Alfie S. Brighton 4-0 Ipswich (Joe S.), Leeds 3-0 Fulham and Man City 2-1 Hull won. Arsenal v Man Utd (Paul P., Mark C.) still to finish."
   }
  ],
  "forecast": {
-  "note": "Field: the 24 other entries through Week 1, with the teams they've used. Weeks 2 and 3 use bookmaker prices (odds.json, 14 Dec); Weeks 4 and 5 use the model.",
+  "note": "Field: the 15 others still in or waiting on Arsenal v Man Utd, with the teams they've used. Week 2 results known except Arsenal. Weeks 2 and 3 use bookmaker prices (odds.json, 20 Dec); Weeks 4 and 5 use the model.",
   "field_size": 24,
   "weeks": [
    {
-    "week": "Week 2",
-    "gw": "GW16",
-    "alive_start": 24.0,
-    "alive_end": 16.3,
-    "teams": [
-     {
-      "team": "Man City",
-      "fixture": "Man City v Hull",
-      "ha": "H",
-      "win_pct": 78,
-      "price": "market",
-      "share": 0.33,
-      "count": 7.9,
-      "most_picked_pct": 44
-     },
-     {
-      "team": "Bournemouth",
-      "fixture": "Bournemouth v Coventry",
-      "ha": "H",
-      "win_pct": 69,
-      "price": "market",
-      "share": 0.189,
-      "count": 4.5,
-      "most_picked_pct": 23
-     },
-     {
-      "team": "Arsenal",
-      "fixture": "Arsenal v Man Utd",
-      "ha": "H",
-      "win_pct": 70,
-      "price": "market",
-      "share": 0.148,
-      "count": 3.5,
-      "most_picked_pct": 16
-     },
-     {
-      "team": "Brighton",
-      "fixture": "Brighton v Ipswich",
-      "ha": "H",
-      "win_pct": 71,
-      "price": "market",
-      "share": 0.124,
-      "count": 3.0,
-      "most_picked_pct": 10
-     },
-     {
-      "team": "Leeds",
-      "fixture": "Leeds v Fulham",
-      "ha": "H",
-      "win_pct": 53,
-      "price": "market",
-      "share": 0.054,
-      "count": 1.3,
-      "most_picked_pct": 3
-     },
-     {
-      "team": "Liverpool",
-      "fixture": "Liverpool v Spurs",
-      "ha": "H",
-      "win_pct": 49,
-      "price": "market",
-      "share": 0.037,
-      "count": 0.9,
-      "most_picked_pct": 1
-     },
-     {
-      "team": "Chelsea",
-      "fixture": "Chelsea v Aston Villa",
-      "ha": "H",
-      "win_pct": 48,
-      "price": "market",
-      "share": 0.035,
-      "count": 0.8,
-      "most_picked_pct": 1
-     },
-     {
-      "team": "Brentford",
-      "fixture": "Brentford v Newcastle",
-      "ha": "H",
-      "win_pct": 49,
-      "price": "market",
-      "share": 0.034,
-      "count": 0.8,
-      "most_picked_pct": 1
-     },
-     {
-      "team": "Forest",
-      "fixture": "Forest v Everton",
-      "ha": "H",
-      "win_pct": 45,
-      "price": "market",
-      "share": 0.024,
-      "count": 0.6,
-      "most_picked_pct": 1
-     },
-     {
-      "team": "Sunderland",
-      "fixture": "Sunderland v Crystal Palace",
-      "ha": "H",
-      "win_pct": 41,
-      "price": "market",
-      "share": 0.016,
-      "count": 0.4,
-      "most_picked_pct": 0
-     }
-    ]
-   },
-   {
     "week": "Week 3",
     "gw": "GW17",
-    "alive_start": 16.3,
-    "alive_end": 8.5,
+    "alive_start": 14.4,
+    "alive_end": 7.6,
     "teams": [
      {
       "team": "Liverpool",
       "fixture": "Hull v Liverpool",
       "ha": "A",
-      "win_pct": 62,
+      "win_pct": 60,
       "price": "market",
-      "share": 0.233,
-      "count": 3.8,
-      "most_picked_pct": 31
-     },
-     {
-      "team": "Arsenal",
-      "fixture": "Crystal Palace v Arsenal",
-      "ha": "A",
-      "win_pct": 63,
-      "price": "market",
-      "share": 0.143,
-      "count": 2.3,
-      "most_picked_pct": 20
+      "share": 0.193,
+      "count": 2.8,
+      "most_picked_pct": 24
      },
      {
       "team": "Chelsea",
       "fixture": "Coventry v Chelsea",
       "ha": "A",
-      "win_pct": 52,
+      "win_pct": 55,
       "price": "market",
-      "share": 0.102,
-      "count": 1.7,
-      "most_picked_pct": 11
+      "share": 0.135,
+      "count": 1.9,
+      "most_picked_pct": 16
      },
      {
       "team": "Everton",
       "fixture": "Everton v Sunderland",
       "ha": "H",
-      "win_pct": 47,
+      "win_pct": 51,
       "price": "market",
-      "share": 0.093,
-      "count": 1.5,
-      "most_picked_pct": 9
+      "share": 0.126,
+      "count": 1.8,
+      "most_picked_pct": 14
+     },
+     {
+      "team": "Arsenal",
+      "fixture": "Crystal Palace v Arsenal",
+      "ha": "A",
+      "win_pct": 65,
+      "price": "market",
+      "share": 0.121,
+      "count": 1.7,
+      "most_picked_pct": 16
      },
      {
       "team": "Brentford",
       "fixture": "Ipswich v Brentford",
       "ha": "A",
-      "win_pct": 51,
+      "win_pct": 52,
       "price": "market",
-      "share": 0.088,
-      "count": 1.4,
-      "most_picked_pct": 9
-     },
-     {
-      "team": "Man Utd",
-      "fixture": "Man Utd v Forest",
-      "ha": "H",
-      "win_pct": 46,
-      "price": "market",
-      "share": 0.081,
+      "share": 0.093,
       "count": 1.3,
-      "most_picked_pct": 6
-     },
-     {
-      "team": "Spurs",
-      "fixture": "Spurs v Bournemouth",
-      "ha": "H",
-      "win_pct": 44,
-      "price": "market",
-      "share": 0.068,
-      "count": 1.1,
-      "most_picked_pct": 4
+      "most_picked_pct": 10
      },
      {
       "team": "Man City",
       "fixture": "Newcastle v Man City",
       "ha": "A",
-      "win_pct": 51,
+      "win_pct": 52,
       "price": "market",
-      "share": 0.061,
+      "share": 0.083,
+      "count": 1.2,
+      "most_picked_pct": 7
+     },
+     {
+      "team": "Man Utd",
+      "fixture": "Man Utd v Forest",
+      "ha": "H",
+      "win_pct": 45,
+      "price": "market",
+      "share": 0.07,
       "count": 1.0,
-      "most_picked_pct": 4
+      "most_picked_pct": 5
+     },
+     {
+      "team": "Spurs",
+      "fixture": "Spurs v Bournemouth",
+      "ha": "H",
+      "win_pct": 45,
+      "price": "market",
+      "share": 0.067,
+      "count": 1.0,
+      "most_picked_pct": 5
      },
      {
       "team": "Aston Villa",
@@ -737,8 +604,8 @@
       "ha": "H",
       "win_pct": 41,
       "price": "market",
-      "share": 0.046,
-      "count": 0.7,
+      "share": 0.044,
+      "count": 0.6,
       "most_picked_pct": 3
      },
      {
@@ -747,215 +614,205 @@
       "ha": "A",
       "win_pct": 47,
       "price": "market",
-      "share": 0.029,
-      "count": 0.5,
-      "most_picked_pct": 1
+      "share": 0.018,
+      "count": 0.3,
+      "most_picked_pct": 0
      }
     ]
    },
    {
     "week": "Week 4",
     "gw": "GW18",
-    "alive_start": 8.5,
-    "alive_end": 4.4,
+    "alive_start": 7.6,
+    "alive_end": 3.9,
     "teams": [
      {
       "team": "Brentford",
       "fixture": "Coventry v Brentford",
       "ha": "A",
-      "win_pct": 64,
+      "win_pct": 59,
       "price": "model",
-      "share": 0.224,
-      "count": 1.9,
-      "most_picked_pct": 29
+      "share": 0.162,
+      "count": 1.2,
+      "most_picked_pct": 20
      },
      {
       "team": "Chelsea",
       "fixture": "Ipswich v Chelsea",
       "ha": "A",
-      "win_pct": 57,
+      "win_pct": 58,
       "price": "model",
-      "share": 0.155,
-      "count": 1.3,
-      "most_picked_pct": 16
-     },
-     {
-      "team": "Arsenal",
-      "fixture": "Fulham v Arsenal",
-      "ha": "A",
-      "win_pct": 62,
-      "price": "model",
-      "share": 0.103,
-      "count": 0.9,
-      "most_picked_pct": 14
+      "share": 0.162,
+      "count": 1.2,
+      "most_picked_pct": 18
      },
      {
       "team": "Bournemouth",
       "fixture": "Crystal Palace v Bournemouth",
       "ha": "A",
-      "win_pct": 53,
+      "win_pct": 52,
       "price": "model",
-      "share": 0.1,
+      "share": 0.116,
+      "count": 0.9,
+      "most_picked_pct": 15
+     },
+     {
+      "team": "Man City",
+      "fixture": "Everton v Man City",
+      "ha": "A",
+      "win_pct": 55,
+      "price": "model",
+      "share": 0.11,
       "count": 0.8,
+      "most_picked_pct": 9
+     },
+     {
+      "team": "Arsenal",
+      "fixture": "Fulham v Arsenal",
+      "ha": "A",
+      "win_pct": 64,
+      "price": "model",
+      "share": 0.09,
+      "count": 0.7,
       "most_picked_pct": 12
      },
      {
       "team": "Man Utd",
       "fixture": "Man Utd v Sunderland",
       "ha": "H",
-      "win_pct": 46,
+      "win_pct": 47,
       "price": "model",
-      "share": 0.085,
+      "share": 0.09,
       "count": 0.7,
-      "most_picked_pct": 6
-     },
-     {
-      "team": "Man City",
-      "fixture": "Everton v Man City",
-      "ha": "A",
-      "win_pct": 52,
-      "price": "model",
-      "share": 0.065,
-      "count": 0.6,
-      "most_picked_pct": 5
+      "most_picked_pct": 7
      },
      {
       "team": "Newcastle",
       "fixture": "Newcastle v Forest",
       "ha": "H",
-      "win_pct": 45,
+      "win_pct": 48,
       "price": "model",
-      "share": 0.065,
+      "share": 0.081,
       "count": 0.6,
-      "most_picked_pct": 4
+      "most_picked_pct": 5
      },
      {
       "team": "Leeds",
       "fixture": "Hull v Leeds",
       "ha": "A",
-      "win_pct": 44,
+      "win_pct": 46,
       "price": "model",
-      "share": 0.05,
+      "share": 0.054,
       "count": 0.4,
-      "most_picked_pct": 3
+      "most_picked_pct": 4
      },
      {
       "team": "Aston Villa",
       "fixture": "Aston Villa v Liverpool",
       "ha": "H",
-      "win_pct": 41,
+      "win_pct": 40,
       "price": "model",
-      "share": 0.044,
-      "count": 0.4,
+      "share": 0.04,
+      "count": 0.3,
       "most_picked_pct": 4
      },
      {
       "team": "Spurs",
       "fixture": "Spurs v Brighton",
       "ha": "H",
-      "win_pct": 34,
+      "win_pct": 32,
       "price": "model",
-      "share": 0.021,
-      "count": 0.2,
-      "most_picked_pct": 1
+      "share": 0.017,
+      "count": 0.1,
+      "most_picked_pct": 0
      }
     ]
    },
    {
     "week": "Week 5",
     "gw": "GW19",
-    "alive_start": 4.4,
-    "alive_end": 2.9,
+    "alive_start": 3.9,
+    "alive_end": 2.5,
     "teams": [
      {
       "team": "Liverpool",
       "fixture": "Liverpool v Coventry",
       "ha": "H",
-      "win_pct": 72,
+      "win_pct": 73,
       "price": "model",
-      "share": 0.247,
+      "share": 0.274,
       "count": 1.1,
-      "most_picked_pct": 22
-     },
-     {
-      "team": "Arsenal",
-      "fixture": "Arsenal v Ipswich",
-      "ha": "H",
-      "win_pct": 84,
-      "price": "model",
-      "share": 0.163,
-      "count": 0.7,
-      "most_picked_pct": 20
-     },
-     {
-      "team": "Brentford",
-      "fixture": "Brentford v Crystal Palace",
-      "ha": "H",
-      "win_pct": 68,
-      "price": "model",
-      "share": 0.159,
-      "count": 0.7,
-      "most_picked_pct": 17
+      "most_picked_pct": 25
      },
      {
       "team": "Man City",
       "fixture": "Man City v Spurs",
       "ha": "H",
-      "win_pct": 61,
+      "win_pct": 63,
       "price": "model",
-      "share": 0.095,
-      "count": 0.4,
-      "most_picked_pct": 6
+      "share": 0.141,
+      "count": 0.6,
+      "most_picked_pct": 9
+     },
+     {
+      "team": "Brentford",
+      "fixture": "Brentford v Crystal Palace",
+      "ha": "H",
+      "win_pct": 65,
+      "price": "model",
+      "share": 0.139,
+      "count": 0.5,
+      "most_picked_pct": 16
+     },
+     {
+      "team": "Arsenal",
+      "fixture": "Arsenal v Ipswich",
+      "ha": "H",
+      "win_pct": 85,
+      "price": "model",
+      "share": 0.118,
+      "count": 0.5,
+      "most_picked_pct": 15
      },
      {
       "team": "Leeds",
       "fixture": "Leeds v Everton",
       "ha": "H",
-      "win_pct": 52,
+      "win_pct": 55,
       "price": "model",
-      "share": 0.084,
-      "count": 0.4,
-      "most_picked_pct": 6
-     },
-     {
-      "team": "Brighton",
-      "fixture": "Brighton v Man Utd",
-      "ha": "H",
-      "win_pct": 57,
-      "price": "model",
-      "share": 0.061,
+      "share": 0.088,
       "count": 0.3,
-      "most_picked_pct": 4
+      "most_picked_pct": 7
      },
      {
       "team": "Forest",
       "fixture": "Forest v Fulham",
       "ha": "H",
-      "win_pct": 48,
+      "win_pct": 51,
       "price": "model",
-      "share": 0.06,
+      "share": 0.077,
       "count": 0.3,
-      "most_picked_pct": 4
-     },
-     {
-      "team": "Chelsea",
-      "fixture": "Chelsea v Newcastle",
-      "ha": "H",
-      "win_pct": 45,
-      "price": "model",
-      "share": 0.036,
-      "count": 0.2,
-      "most_picked_pct": 2
+      "most_picked_pct": 6
      },
      {
       "team": "Sunderland",
       "fixture": "Sunderland v Hull",
       "ha": "H",
-      "win_pct": 42,
+      "win_pct": 46,
+      "price": "market",
+      "share": 0.048,
+      "count": 0.2,
+      "most_picked_pct": 2
+     },
+     {
+      "team": "Brighton",
+      "fixture": "Brighton v Man Utd",
+      "ha": "H",
+      "win_pct": 58,
       "price": "model",
-      "share": 0.034,
+      "share": 0.038,
       "count": 0.1,
-      "most_picked_pct": 1
+      "most_picked_pct": 2
      },
      {
       "team": "Bournemouth",
@@ -966,127 +823,40 @@
       "share": 0.031,
       "count": 0.1,
       "most_picked_pct": 3
+     },
+     {
+      "team": "Chelsea",
+      "fixture": "Chelsea v Newcastle",
+      "ha": "H",
+      "win_pct": 42,
+      "price": "model",
+      "share": 0.022,
+      "count": 0.1,
+      "most_picked_pct": 1
      }
     ]
    }
   ],
   "insights": [
-   "About 16 of the other 24 are expected through Week 2, 8 through Week 3, 4 through Week 4 and 3 through Week 5.",
-   "In 25% of simulations the whole field is out by the end of Week 5.",
-   "Man City v Hull is the likeliest Week 2 pile-on (33%).",
-   "Week 5 (GW19) has the best price of the window: Arsenal v Ipswich (84%, model)."
+   "About 8 of the others are expected through Week 3, 4 through Week 4 and 3 through Week 5.",
+   "In 23% of simulations the whole field is out by the end of Week 5.",
+   "The model has misjudged the pile-on team in both weeks so far (City), so treat the Week 3 shares loosely."
   ],
   "method": "Elo ratings (2024/25 on, results through GW15) calibrated to bookmaker prices, a pick model fitted on every past Cricketers pick (win chance, its square and home), a shared weekly 'buzz' per team, 20,000 simulations."
  },
  "players": [
   {
-   "name": "Alan D.",
+   "name": "Mark C.",
    "status": "Alive",
    "picks": [
     {
      "week": "Week 1",
-     "team": "Brighton",
+     "team": "Brentford",
      "result": "W"
     },
     {
      "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Albie N.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Alfie S.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Chris S.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Leeds",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Dave D.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Leeds",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Jamie S.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Jason F.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
+     "team": "Arsenal",
      "result": ""
     }
    ]
@@ -1108,54 +878,6 @@
    ]
   },
   {
-   "name": "Paul T.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Sarah L.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Tim S.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Brighton",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
-    }
-   ]
-  },
-  {
    "name": "Abbey N.",
    "status": "Alive",
    "picks": [
@@ -1167,23 +889,7 @@
     {
      "week": "Week 2",
      "team": "Brighton",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Ant D.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
      "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Man City",
-     "result": ""
     }
    ]
   },
@@ -1199,71 +905,7 @@
     {
      "week": "Week 2",
      "team": "Brighton",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Ian M.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
      "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Leeds",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Joe S.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Brighton",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Kevin B.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Brighton",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Lee B.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Arsenal",
-     "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Brighton",
-     "result": ""
     }
    ]
   },
@@ -1279,71 +921,55 @@
     {
      "week": "Week 2",
      "team": "Brighton",
-     "result": ""
-    }
-   ]
-  },
-  {
-   "name": "Jess D.",
-   "status": "Alive",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Newcastle",
      "result": "W"
-    },
-    {
-     "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
     }
    ]
   },
   {
-   "name": "Paul H.",
+   "name": "Joe S.",
    "status": "Alive",
    "picks": [
     {
      "week": "Week 1",
-     "team": "Newcastle",
+     "team": "Arsenal",
      "result": "W"
     },
     {
      "week": "Week 2",
      "team": "Brighton",
-     "result": ""
+     "result": "W"
     }
    ]
   },
   {
-   "name": "Terri B.",
+   "name": "Kevin B.",
    "status": "Alive",
    "picks": [
     {
      "week": "Week 1",
-     "team": "Newcastle",
+     "team": "Arsenal",
      "result": "W"
     },
     {
      "week": "Week 2",
      "team": "Brighton",
-     "result": ""
+     "result": "W"
     }
    ]
   },
   {
-   "name": "Dean A.",
+   "name": "Lee B.",
    "status": "Alive",
    "picks": [
     {
      "week": "Week 1",
-     "team": "Aston Villa",
+     "team": "Arsenal",
      "result": "W"
     },
     {
      "week": "Week 2",
-     "team": "Bournemouth",
-     "result": ""
+     "team": "Brighton",
+     "result": "W"
     }
    ]
   },
@@ -1359,7 +985,103 @@
     {
      "week": "Week 2",
      "team": "Brighton",
-     "result": ""
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "name": "Paul H.",
+   "status": "Alive",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Newcastle",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "name": "Terri B.",
+   "status": "Alive",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Newcastle",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Brighton",
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "name": "Chris S.",
+   "status": "Alive",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Leeds",
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "name": "Dave D.",
+   "status": "Alive",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Leeds",
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "name": "Ian M.",
+   "status": "Alive",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Arsenal",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Leeds",
+     "result": "W"
+    }
+   ]
+  },
+  {
+   "name": "Ant D.",
+   "status": "Alive",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Arsenal",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Man City",
+     "result": "W"
     }
    ]
   },
@@ -1375,23 +1097,211 @@
     {
      "week": "Week 2",
      "team": "Man City",
-     "result": ""
+     "result": "W"
     }
    ]
   },
   {
-   "name": "Mark C.",
-   "status": "Alive",
+   "name": "Alan D.",
+   "status": "Out Week 2",
    "picks": [
     {
      "week": "Week 1",
-     "team": "Brentford",
+     "team": "Brighton",
      "result": "W"
     },
     {
      "week": "Week 2",
-     "team": "Arsenal",
-     "result": ""
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Albie N.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Alfie S.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Dean A.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Aston Villa",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Jamie S.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Jason F.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Jess D.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Newcastle",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Paul T.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Sarah L.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Tim S.",
+   "status": "Out Week 2",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Brighton",
+     "result": "W"
+    },
+    {
+     "week": "Week 2",
+     "team": "Bournemouth",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Anna T.",
+   "status": "Out Week 1",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Forest",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Hannah W.",
+   "status": "Out Week 1",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Forest",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Craig N.",
+   "status": "Out Week 1",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Liverpool",
+     "result": "D"
+    }
+   ]
+  },
+  {
+   "name": "Jenny D.",
+   "status": "Out Week 1",
+   "picks": [
+    {
+     "week": "Week 1",
+     "team": "Liverpool",
+     "result": "D"
     }
    ]
   },
@@ -1458,50 +1368,6 @@
      "week": "Week 1",
      "team": "Man Utd",
      "result": "L"
-    }
-   ]
-  },
-  {
-   "name": "Anna T.",
-   "status": "Out Week 1",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Forest",
-     "result": "D"
-    }
-   ]
-  },
-  {
-   "name": "Hannah W.",
-   "status": "Out Week 1",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Forest",
-     "result": "D"
-    }
-   ]
-  },
-  {
-   "name": "Craig N.",
-   "status": "Out Week 1",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Liverpool",
-     "result": "D"
-    }
-   ]
-  },
-  {
-   "name": "Jenny D.",
-   "status": "Out Week 1",
-   "picks": [
-    {
-     "week": "Week 1",
-     "team": "Liverpool",
-     "result": "D"
     }
    ]
   },

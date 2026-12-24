@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:57:24Z",
+ "updated": "2026-12-24T06:06:53Z",
  "source": "The Odds API (UK bookmakers)",
  "events": [
   {
@@ -29,7 +29,7 @@
      "name": "Betfair",
      "home": 2.28,
      "draw": 3.55,
-     "away": 3.5
+     "away": 3.55
     },
     {
      "name": "Betfair Sportsbook",
@@ -41,7 +41,7 @@
      "name": "Betfred (UK)",
      "home": 2.2,
      "draw": 3.4,
-     "away": 3.3
+     "away": 3.25
     },
     {
      "name": "Betway",
@@ -69,9 +69,9 @@
     },
     {
      "name": "Grosvenor",
-     "home": 2.2,
-     "draw": 3.4,
-     "away": 3.25
+     "home": 2.14,
+     "draw": 3.45,
+     "away": 3.35
     },
     {
      "name": "Ladbrokes",
@@ -81,15 +81,15 @@
     },
     {
      "name": "LiveScore Bet",
-     "home": 2.14,
-     "draw": 3.3,
-     "away": 3.15
+     "home": 2.08,
+     "draw": 3.35,
+     "away": 3.25
     },
     {
      "name": "Matchbook",
      "home": 2.28,
      "draw": 3.55,
-     "away": 3.5
+     "away": 3.55
     },
     {
      "name": "Paddy Power",
@@ -106,26 +106,26 @@
     {
      "name": "Smarkets",
      "home": 2.28,
-     "draw": 3.55,
+     "draw": 3.5,
      "away": 3.5
     },
     {
      "name": "Unibet (UK)",
      "home": 2.2,
-     "draw": 3.4,
+     "draw": 3.5,
      "away": 3.25
     },
     {
      "name": "Virgin Bet",
-     "home": 2.14,
-     "draw": 3.3,
-     "away": 3.15
+     "home": 2.08,
+     "draw": 3.35,
+     "away": 3.25
     },
     {
      "name": "William Hill",
-     "home": 2.2,
+     "home": 2.15,
      "draw": 3.25,
-     "away": 3.0
+     "away": 3.1
     }
    ]
   },
@@ -154,7 +154,7 @@
     },
     {
      "name": "Betfair",
-     "home": 2.36,
+     "home": 2.34,
      "draw": 3.65,
      "away": 3.25
     },
@@ -166,8 +166,8 @@
     },
     {
      "name": "Betfred (UK)",
-     "home": 2.2,
-     "draw": 3.6,
+     "home": 2.25,
+     "draw": 3.5,
      "away": 3.1
     },
     {
@@ -197,7 +197,7 @@
     {
      "name": "Grosvenor",
      "home": 2.14,
-     "draw": 3.65,
+     "draw": 3.6,
      "away": 3.2
     },
     {
@@ -209,12 +209,12 @@
     {
      "name": "LiveScore Bet",
      "home": 2.1,
-     "draw": 3.55,
+     "draw": 3.5,
      "away": 3.1
     },
     {
      "name": "Matchbook",
-     "home": 2.36,
+     "home": 2.34,
      "draw": 3.65,
      "away": 3.25
     },
@@ -245,7 +245,7 @@
     {
      "name": "Virgin Bet",
      "home": 2.1,
-     "draw": 3.55,
+     "draw": 3.5,
      "away": 3.1
     },
     {
@@ -269,19 +269,19 @@
     },
     {
      "name": "Bet Victor",
-     "home": 3.9,
+     "home": 4.0,
      "draw": 4.0,
      "away": 1.6
     },
     {
      "name": "Betano (UK)",
-     "home": 3.9,
+     "home": 4.0,
      "draw": 4.0,
      "away": 1.6
     },
     {
      "name": "Betfair",
-     "home": 5.1,
+     "home": 5.0,
      "draw": 4.4,
      "away": 1.73
     },
@@ -341,7 +341,7 @@
     },
     {
      "name": "Matchbook",
-     "home": 5.1,
+     "home": 5.0,
      "draw": 4.4,
      "away": 1.73
     },
@@ -353,13 +353,13 @@
     },
     {
      "name": "Sky Bet",
-     "home": 4.33,
+     "home": 4.5,
      "draw": 4.0,
      "away": 1.67
     },
     {
      "name": "Smarkets",
-     "home": 5.1,
+     "home": 5.0,
      "draw": 4.4,
      "away": 1.73
     },
@@ -420,8 +420,8 @@
     },
     {
      "name": "Betfred (UK)",
-     "home": 4.0,
-     "draw": 3.6,
+     "home": 3.75,
+     "draw": 3.75,
      "away": 1.9
     },
     {
@@ -433,7 +433,7 @@
     {
      "name": "BoyleSports",
      "home": 4.0,
-     "draw": 3.6,
+     "draw": 3.75,
      "away": 1.87
     },
     {
@@ -444,7 +444,7 @@
     },
     {
      "name": "Coral",
-     "home": 3.8,
+     "home": 3.9,
      "draw": 3.6,
      "away": 1.85
     },
@@ -456,7 +456,7 @@
     },
     {
      "name": "Ladbrokes",
-     "home": 3.8,
+     "home": 3.9,
      "draw": 3.6,
      "away": 1.85
     },
@@ -517,25 +517,25 @@
    "bookmakers": [
     {
      "name": "888sport",
-     "home": 1.8,
-     "draw": 3.4,
-     "away": 4.33
+     "home": 1.85,
+     "draw": 3.3,
+     "away": 4.2
     },
     {
      "name": "Bet Victor",
-     "home": 1.75,
+     "home": 1.77,
      "draw": 3.4,
      "away": 3.9
     },
     {
      "name": "Betano (UK)",
-     "home": 1.75,
+     "home": 1.77,
      "draw": 3.4,
      "away": 3.9
     },
     {
      "name": "Betfair",
-     "home": 1.93,
+     "home": 1.94,
      "draw": 3.6,
      "away": 4.7
     },
@@ -549,7 +549,7 @@
      "name": "Betfred (UK)",
      "home": 1.83,
      "draw": 3.5,
-     "away": 4.5
+     "away": 4.33
     },
     {
      "name": "Betway",
@@ -565,8 +565,8 @@
     },
     {
      "name": "Casumo",
-     "home": 1.8,
-     "draw": 3.4,
+     "home": 1.83,
+     "draw": 3.3,
      "away": 4.2
     },
     {
@@ -595,7 +595,7 @@
     },
     {
      "name": "Matchbook",
-     "home": 1.93,
+     "home": 1.94,
      "draw": 3.6,
      "away": 4.7
     },
@@ -615,7 +615,7 @@
      "name": "Smarkets",
      "home": 1.93,
      "draw": 3.55,
-     "away": 4.7
+     "away": 4.6
     },
     {
      "name": "Unibet (UK)",
@@ -631,9 +631,9 @@
     },
     {
      "name": "William Hill",
-     "home": 1.8,
+     "home": 1.85,
      "draw": 3.3,
-     "away": 4.2
+     "away": 4.0
     }
    ]
   },
@@ -664,24 +664,24 @@
      "name": "Betfair",
      "home": 6.2,
      "draw": 4.6,
-     "away": 1.59
+     "away": 1.6
     },
     {
      "name": "Betfair Sportsbook",
-     "home": 6.0,
-     "draw": 4.4,
+     "home": 5.5,
+     "draw": 4.5,
      "away": 1.55
     },
     {
      "name": "Betfred (UK)",
-     "home": 6.0,
+     "home": 5.5,
      "draw": 4.5,
-     "away": 1.5
+     "away": 1.53
     },
     {
      "name": "Betway",
      "home": 5.5,
-     "draw": 4.5,
+     "draw": 4.33,
      "away": 1.5
     },
     {
@@ -693,20 +693,20 @@
     {
      "name": "Casumo",
      "home": 5.25,
-     "draw": 4.33,
+     "draw": 4.2,
      "away": 1.5
     },
     {
      "name": "Coral",
-     "home": 5.5,
-     "draw": 4.4,
+     "home": 5.25,
+     "draw": 4.5,
      "away": 1.5
     },
     {
      "name": "Grosvenor",
-     "home": 6.25,
-     "draw": 4.6,
-     "away": 1.48
+     "home": 6.0,
+     "draw": 4.5,
+     "away": 1.5
     },
     {
      "name": "Ladbrokes",
@@ -716,45 +716,45 @@
     },
     {
      "name": "LiveScore Bet",
-     "home": 6.0,
-     "draw": 4.5,
-     "away": 1.45
+     "home": 5.75,
+     "draw": 4.4,
+     "away": 1.48
     },
     {
      "name": "Matchbook",
      "home": 6.2,
      "draw": 4.6,
-     "away": 1.59
+     "away": 1.6
     },
     {
      "name": "Paddy Power",
      "home": 5.5,
-     "draw": 4.33,
+     "draw": 4.4,
      "away": 1.5
     },
     {
      "name": "Sky Bet",
-     "home": 5.75,
-     "draw": 4.2,
+     "home": 5.5,
+     "draw": 4.33,
      "away": 1.53
     },
     {
      "name": "Smarkets",
      "home": 6.2,
      "draw": 4.6,
-     "away": 1.59
+     "away": 1.6
     },
     {
      "name": "Unibet (UK)",
-     "home": 5.5,
+     "home": 5.25,
      "draw": 4.5,
-     "away": 1.54
+     "away": 1.58
     },
     {
      "name": "Virgin Bet",
-     "home": 6.0,
-     "draw": 4.5,
-     "away": 1.45
+     "home": 5.75,
+     "draw": 4.4,
+     "away": 1.48
     },
     {
      "name": "William Hill",
@@ -789,9 +789,9 @@
     },
     {
      "name": "Betfair",
-     "home": 4.0,
+     "home": 4.1,
      "draw": 4.3,
-     "away": 1.9
+     "away": 1.89
     },
     {
      "name": "Betfair Sportsbook",
@@ -849,9 +849,9 @@
     },
     {
      "name": "Matchbook",
-     "home": 4.0,
+     "home": 4.1,
      "draw": 4.3,
-     "away": 1.9
+     "away": 1.89
     },
     {
      "name": "Paddy Power",
@@ -869,7 +869,7 @@
      "name": "Smarkets",
      "home": 4.1,
      "draw": 4.3,
-     "away": 1.9
+     "away": 1.89
     },
     {
      "name": "Unibet (UK)",
@@ -904,15 +904,15 @@
     },
     {
      "name": "Bet Victor",
-     "home": 4.1,
+     "home": 4.0,
      "draw": 4.2,
-     "away": 1.53
+     "away": 1.55
     },
     {
      "name": "Betano (UK)",
-     "home": 4.1,
+     "home": 4.0,
      "draw": 4.2,
-     "away": 1.53
+     "away": 1.55
     },
     {
      "name": "Betfair",
@@ -934,9 +934,9 @@
     },
     {
      "name": "Betway",
-     "home": 4.33,
+     "home": 4.5,
      "draw": 4.33,
-     "away": 1.6
+     "away": 1.61
     },
     {
      "name": "BoyleSports",
@@ -1002,7 +1002,7 @@
      "name": "Unibet (UK)",
      "home": 4.75,
      "draw": 4.35,
-     "away": 1.62
+     "away": 1.65
     },
     {
      "name": "Virgin Bet",
@@ -1031,27 +1031,27 @@
     },
     {
      "name": "Bet Victor",
-     "home": 1.85,
+     "home": 1.87,
      "draw": 3.7,
-     "away": 3.1
+     "away": 3.0
     },
     {
      "name": "Betano (UK)",
-     "home": 1.85,
+     "home": 1.87,
      "draw": 3.7,
      "away": 3.1
     },
     {
      "name": "Betfair",
-     "home": 2.12,
+     "home": 2.08,
      "draw": 3.9,
-     "away": 3.65
+     "away": 3.7
     },
     {
      "name": "Betfair Sportsbook",
-     "home": 2.0,
+     "home": 1.95,
      "draw": 3.6,
-     "away": 3.4
+     "away": 3.5
     },
     {
      "name": "Betfred (UK)",
@@ -1061,9 +1061,9 @@
     },
     {
      "name": "Betway",
-     "home": 2.0,
+     "home": 1.95,
      "draw": 3.6,
-     "away": 3.25
+     "away": 3.3
     },
     {
      "name": "BoyleSports",
@@ -1075,7 +1075,7 @@
      "name": "Casumo",
      "home": 1.95,
      "draw": 3.5,
-     "away": 3.25
+     "away": 3.3
     },
     {
      "name": "Coral",
@@ -1103,15 +1103,15 @@
     },
     {
      "name": "Matchbook",
-     "home": 2.12,
+     "home": 2.08,
      "draw": 3.9,
-     "away": 3.65
+     "away": 3.7
     },
     {
      "name": "Paddy Power",
-     "home": 2.0,
+     "home": 1.95,
      "draw": 3.6,
-     "away": 3.4
+     "away": 3.5
     },
     {
      "name": "Sky Bet",
@@ -1121,14 +1121,14 @@
     },
     {
      "name": "Smarkets",
-     "home": 2.12,
+     "home": 2.08,
      "draw": 3.9,
-     "away": 3.6
+     "away": 3.65
     },
     {
      "name": "Unibet (UK)",
      "home": 2.05,
-     "draw": 3.75,
+     "draw": 3.6,
      "away": 3.4
     },
     {
@@ -1170,13 +1170,13 @@
     },
     {
      "name": "Betfair",
-     "home": 8.0,
-     "draw": 5.1,
+     "home": 7.6,
+     "draw": 5.2,
      "away": 1.46
     },
     {
      "name": "Betfred (UK)",
-     "home": 7.0,
+     "home": 6.5,
      "draw": 4.6,
      "away": 1.44
     },
@@ -1207,8 +1207,8 @@
     {
      "name": "Grosvenor",
      "home": 7.5,
-     "draw": 4.75,
-     "away": 1.41
+     "draw": 4.7,
+     "away": 1.42
     },
     {
      "name": "Ladbrokes",
@@ -1220,31 +1220,31 @@
      "name": "LiveScore Bet",
      "home": 7.0,
      "draw": 4.5,
-     "away": 1.4
+     "away": 1.41
     },
     {
      "name": "Matchbook",
-     "home": 8.0,
-     "draw": 5.1,
+     "home": 7.6,
+     "draw": 5.2,
      "away": 1.46
     },
     {
      "name": "Paddy Power",
      "home": 7.0,
-     "draw": 4.5,
-     "away": 1.4
+     "draw": 4.75,
+     "away": 1.36
     },
     {
      "name": "Sky Bet",
      "home": 7.0,
-     "draw": 4.5,
+     "draw": 4.6,
      "away": 1.4
     },
     {
      "name": "Smarkets",
-     "home": 8.0,
+     "home": 7.6,
      "draw": 5.1,
-     "away": 1.46
+     "away": 1.45
     },
     {
      "name": "Unibet (UK)",
@@ -1256,7 +1256,7 @@
      "name": "Virgin Bet",
      "home": 7.0,
      "draw": 4.5,
-     "away": 1.4
+     "away": 1.41
     },
     {
      "name": "William Hill",
@@ -1293,7 +1293,7 @@
      "name": "Betfair",
      "home": 2.62,
      "draw": 3.6,
-     "away": 2.72
+     "away": 2.76
     },
     {
      "name": "Betfred (UK)",
@@ -1335,7 +1335,7 @@
      "name": "Matchbook",
      "home": 2.64,
      "draw": 3.6,
-     "away": 2.72
+     "away": 2.76
     },
     {
      "name": "Paddy Power",
@@ -1353,7 +1353,7 @@
      "name": "Smarkets",
      "home": 2.6,
      "draw": 3.55,
-     "away": 2.7
+     "away": 2.74
     },
     {
      "name": "Unibet (UK)",
@@ -1388,21 +1388,21 @@
     },
     {
      "name": "Bet Victor",
-     "home": 4.2,
-     "draw": 3.5,
-     "away": 1.67
+     "home": 4.33,
+     "draw": 3.6,
+     "away": 1.65
     },
     {
      "name": "Betano (UK)",
-     "home": 4.2,
-     "draw": 3.5,
-     "away": 1.67
+     "home": 4.33,
+     "draw": 3.6,
+     "away": 1.65
     },
     {
      "name": "Betfair",
      "home": 5.1,
-     "draw": 3.75,
-     "away": 1.77
+     "draw": 3.7,
+     "away": 1.79
     },
     {
      "name": "Betfred (UK)",
@@ -1443,8 +1443,8 @@
     {
      "name": "Matchbook",
      "home": 5.1,
-     "draw": 3.65,
-     "away": 1.77
+     "draw": 3.7,
+     "away": 1.79
     },
     {
      "name": "Paddy Power",
@@ -1461,14 +1461,14 @@
     {
      "name": "Smarkets",
      "home": 5.0,
-     "draw": 3.7,
-     "away": 1.76
+     "draw": 3.65,
+     "away": 1.78
     },
     {
      "name": "Unibet (UK)",
      "home": 4.75,
      "draw": 3.6,
-     "away": 1.75
+     "away": 1.73
     },
     {
      "name": "Virgin Bet",
@@ -1551,7 +1551,7 @@
     },
     {
      "name": "Matchbook",
-     "home": 5.0,
+     "home": 5.1,
      "draw": 4.3,
      "away": 1.71
     },
@@ -1571,7 +1571,7 @@
      "name": "Smarkets",
      "home": 5.0,
      "draw": 4.2,
-     "away": 1.7
+     "away": 1.69
     },
     {
      "name": "Unibet (UK)",
@@ -1620,7 +1620,7 @@
      "name": "Betfair",
      "home": 5.9,
      "draw": 4.3,
-     "away": 1.58
+     "away": 1.61
     },
     {
      "name": "Betfred (UK)",
@@ -1662,7 +1662,7 @@
      "name": "Matchbook",
      "home": 5.9,
      "draw": 4.3,
-     "away": 1.58
+     "away": 1.61
     },
     {
      "name": "Paddy Power",
@@ -1680,7 +1680,7 @@
      "name": "Smarkets",
      "home": 5.8,
      "draw": 4.2,
-     "away": 1.57
+     "away": 1.6
     },
     {
      "name": "Unibet (UK)",
@@ -1727,7 +1727,7 @@
     },
     {
      "name": "Betfair",
-     "home": 3.8,
+     "home": 3.75,
      "draw": 3.9,
      "away": 1.99
     },
@@ -1769,7 +1769,7 @@
     },
     {
      "name": "Matchbook",
-     "home": 3.8,
+     "home": 3.75,
      "draw": 3.9,
      "away": 1.99
     },
@@ -1787,7 +1787,7 @@
     },
     {
      "name": "Smarkets",
-     "home": 3.75,
+     "home": 3.7,
      "draw": 3.85,
      "away": 1.98
     },
@@ -1945,13 +1945,13 @@
     },
     {
      "name": "Betfair",
-     "home": 1.7,
+     "home": 1.68,
      "draw": 4.1,
      "away": 5.5
     },
     {
      "name": "Betfred (UK)",
-     "home": 1.62,
+     "home": 1.6,
      "draw": 4.0,
      "away": 5.5
     },
@@ -1987,9 +1987,9 @@
     },
     {
      "name": "Matchbook",
-     "home": 1.69,
+     "home": 1.68,
      "draw": 4.1,
-     "away": 5.4
+     "away": 5.6
     },
     {
      "name": "Paddy Power",
@@ -2005,7 +2005,7 @@
     },
     {
      "name": "Smarkets",
-     "home": 1.69,
+     "home": 1.67,
      "draw": 4.0,
      "away": 5.4
     },
@@ -2272,9 +2272,9 @@
     },
     {
      "name": "Betfair",
-     "home": 4.8,
+     "home": 4.7,
      "draw": 4.3,
-     "away": 1.71
+     "away": 1.72
     },
     {
      "name": "Betfred (UK)",
@@ -2314,9 +2314,9 @@
     },
     {
      "name": "Matchbook",
-     "home": 4.6,
+     "home": 4.7,
      "draw": 4.3,
-     "away": 1.7
+     "away": 1.72
     },
     {
      "name": "Paddy Power",
@@ -2332,9 +2332,9 @@
     },
     {
      "name": "Smarkets",
-     "home": 4.7,
+     "home": 4.5,
      "draw": 4.2,
-     "away": 1.7
+     "away": 1.71
     },
     {
      "name": "Unibet (UK)",
@@ -2376,7 +2376,7 @@
     {
      "name": "Betfair",
      "home": 2.0,
-     "draw": 1.27,
+     "draw": 1.12,
      "away": 1.34
     },
     {

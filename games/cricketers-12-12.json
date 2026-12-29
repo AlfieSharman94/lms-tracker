@@ -7,10 +7,10 @@
  "status": "active",
  "result": "",
  "started": "GW15, Sat 12 Dec 2026",
- "updated": "Mon 28 Dec 2026",
+ "updated": "Tue 29 Dec 2026",
  "next_week": "Week 4 (GW18)",
  "deadline": "",
- "headline": "All three of our entries are out: Joe S. went on Liverpool's 1-1 draw at Hull. 7 entries left going into Week 4 (GW18, 29 to 30 Dec).",
+ "headline": "7 left going into Week 4 (GW18): Chelsea 2, Brentford 2, Man City, Man Utd and Newcastle 1 each. All three of our entries are out.",
  "summary": {
   "entries_remaining": 7,
   "entries_remaining_note": "Through Week 3",
@@ -448,13 +448,15 @@
   "Ray S. went out in Week 1 (Man City 3-3 Chelsea), Alfie S. in Week 2 (Bournemouth 1-1 Coventry), Joe S. in Week 3 (Hull 1-1 Liverpool). All three on draws.",
   "Week 3: Arsenal (66%) and Liverpool (62%), the two biggest prices, both drew. Chelsea at Coventry, the backup, won 3-1.",
   "The 7 left: Dave D., Kevin B., Charlie C., Mark C., Ian M., Luke S., Ant D. Only Ant D. can still use Brighton, only Dave D. and Luke S. Arsenal; all 7 can use Liverpool, Newcastle, Spurs and Bournemouth.",
-  "Tracking to the end. Fixtures show how many of the 7 can still use each favourite."
+  "Tracking to the end. Fixtures show how many of the 7 can still use each favourite.",
+  "Had Joe S. survived, the plan for Week 4 was Chelsea at Ipswich (59%), backup Man City at Everton (59%). Our 14 Dec plan also had Alfie S. on Brentford at Coventry (54%)."
  ],
  "pileons": [
   "Week 1 (actual): Brighton 11 of 39 and Arsenal 7 all went through. The 13 out were spread across City, Man Utd, Forest, Liverpool, Spurs and Sunderland.",
   "Week 2 (actual): Bournemouth 10, Brighton 9, Leeds 3, Arsenal 2, Man City 2. Bournemouth's draw took out 10 of 26.",
   "Week 3 (actual): of the 7 through, 4 were on Chelsea, 2 on Brighton and 1 on Man Utd. 9 of 16 went out.",
-  "Week 4 forecast: Man Utd 23% of the 7, Man City 16%, Brentford 10%, Chelsea 9%."
+  "Week 4 forecast: Man Utd 23% of the 7, Man City 16%, Brentford 10%, Chelsea 9%.",
+  "Week 4 (actual picks): Chelsea 2 (Mark C., Ian M.), Brentford 2 (Luke S., Ant D.), Man City 1 (Kevin B.), Man Utd 1 (Charlie C.), Newcastle 1 (Dave D.). The forecast had Man Utd as the likeliest pick; the field split five ways."
  ],
  "history": [
   {
@@ -835,6 +837,11 @@
      "week": "Week 3",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Chelsea",
+     "result": ""
     }
    ]
   },
@@ -856,6 +863,11 @@
      "week": "Week 3",
      "team": "Brighton",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Chelsea",
+     "result": ""
     }
    ]
   },
@@ -877,6 +889,11 @@
      "week": "Week 3",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Brentford",
+     "result": ""
     }
    ]
   },
@@ -898,6 +915,11 @@
      "week": "Week 3",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Man Utd",
+     "result": ""
     }
    ]
   },
@@ -919,6 +941,11 @@
      "week": "Week 3",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Man City",
+     "result": ""
     }
    ]
   },
@@ -940,6 +967,11 @@
      "week": "Week 3",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Brentford",
+     "result": ""
     }
    ]
   },
@@ -961,6 +993,11 @@
      "week": "Week 3",
      "team": "Man Utd",
      "result": "W"
+    },
+    {
+     "week": "Week 4",
+     "team": "Newcastle",
+     "result": ""
     }
    ]
   },

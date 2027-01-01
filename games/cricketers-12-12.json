@@ -7,10 +7,10 @@
  "status": "active",
  "result": "",
  "started": "GW15, Sat 12 Dec 2026",
- "updated": "Thu 31 Dec 2026",
+ "updated": "Fri 1 Jan 2027",
  "next_week": "Week 5 (GW19)",
  "deadline": "",
- "headline": "5 left after Week 4: Kevin B. (Man City 0-0 at Everton) and Dave D. (Newcastle 2-2 Forest) went out. All three of our entries are out.",
+ "headline": "5 left going into Week 5 (GW19): Liverpool 3, Arsenal 1, Brentford 1, all on Saturday at 15:00. All three of our entries are out.",
  "summary": {
   "entries_remaining": 5,
   "entries_remaining_note": "Through Week 4",
@@ -458,7 +458,8 @@
   "Week 3 (actual): of the 7 through, 4 were on Chelsea, 2 on Brighton and 1 on Man Utd. 9 of 16 went out.",
   "Week 4 forecast: Man Utd 23% of the 7, Man City 16%, Brentford 10%, Chelsea 9%.",
   "Week 4 (actual picks): Chelsea 2 (Mark C., Ian M.), Brentford 2 (Luke S., Ant D.), Man City 1 (Kevin B.), Man Utd 1 (Charlie C.), Newcastle 1 (Dave D.). The forecast had Man Utd as the likeliest pick; the field split five ways.",
-  "Week 5 forecast: Liverpool 48% of the 5, Man City 10%, Arsenal 8%, Leeds 8%."
+  "Week 5 forecast: Liverpool 48% of the 5, Man City 10%, Arsenal 8%, Leeds 8%.",
+  "Week 5 (actual picks): Liverpool 3 (Mark C., Ian M., Ant D.) v Coventry 77%, Arsenal 1 (Luke S.) v Ipswich 83%, Brentford 1 (Charlie C.) v Palace 61%. Chance all five go out: about 1.5%."
  ],
  "history": [
   {
@@ -851,6 +852,11 @@
      "week": "Week 4",
      "team": "Brentford",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Liverpool",
+     "result": ""
     }
    ]
   },
@@ -877,6 +883,11 @@
      "week": "Week 4",
      "team": "Brentford",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Arsenal",
+     "result": ""
     }
    ]
   },
@@ -903,6 +914,11 @@
      "week": "Week 4",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Liverpool",
+     "result": ""
     }
    ]
   },
@@ -929,6 +945,11 @@
      "week": "Week 4",
      "team": "Chelsea",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Liverpool",
+     "result": ""
     }
    ]
   },
@@ -955,6 +976,11 @@
      "week": "Week 4",
      "team": "Man Utd",
      "result": "W"
+    },
+    {
+     "week": "Week 5",
+     "team": "Brentford",
+     "result": ""
     }
    ]
   },
